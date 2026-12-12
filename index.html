@@ -1,616 +1,761 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SR MobilTech - Official Firmware, Flash Files & GSM Tools</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <title>SR MobilTech (SRMobileTech) • APK Bypass, Software PC, Unlock Tools Free & Driver</title>
+  <meta name="description" content="SR MobilTech (SRMobileTech) official portal for Direct Open FRP Bypass shortcuts, Software PC, Unlock Tools Free, USB Drivers, RAR passwords, and instant download links." />
+  <meta name="keywords" content="SR MobilTech, SRMobileTech, sr mobiltech, srmobiletech, FRP bypass, Direct Open shortcuts, Software PC, Unlock Tools Free, GSM tools, USB drivers" />
+  <meta property="og:title" content="SR MobilTech • APK Bypass, Software PC, Unlock Tools Free & Driver" />
+  <meta property="og:description" content="Direct Open FRP shortcuts, Software PC, Unlock Tools Free, and Drivers with instant download links." />
+  <meta property="og:type" content="website" />
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap');
+    :root {
+      --bg-main: #060b14;
+      --bg-card: #0e1726;
+      --bg-soft: #132035;
+      --border: #1e314f;
+      --text-main: #eef4ff;
+      --text-muted: #93a7c4;
+      --accent: #2589ff;
+      --accent-2: #00c2ff;
+      --mf: #0070f3;
+      --mega: #d9272e;
+      --gdrive: #0f9d58;
+      --direct: #0ea5e9;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Arial, sans-serif; }
+    html { scroll-behavior: smooth; }
     body {
-      font-family: 'Inter', sans-serif;
-      background-color: #0b0f19;
-      color: #e2e8f0;
+      background: radial-gradient(circle at top, #0d1d36 0%, var(--bg-main) 55%);
+      color: var(--text-main);
+      line-height: 1.5;
+      min-height: 100vh;
     }
-    .mono {
-      font-family: 'JetBrains Mono', monospace;
+    .container { max-width: 1120px; margin: 0 auto; padding: 16px; }
+
+    /* Header */
+    .topbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+      background: rgba(14, 23, 38, 0.94); border: 1px solid var(--border); border-radius: 14px;
+      padding: 14px 18px; margin-bottom: 14px;
     }
-    ::-webkit-scrollbar {
-      width: 8px;
-      height: 8px;
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .logo-badge {
+      width: 44px; height: 44px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 18px; color: #fff; flex-shrink: 0;
     }
-    ::-webkit-scrollbar-track {
-      background: #0f172a;
+    .brand-title { font-size: 20px; font-weight: 700; color: #fff; }
+    .brand-sub { font-size: 11px; letter-spacing: 0.9px; color: var(--accent-2); text-transform: uppercase; font-weight: 600; }
+    .mode-pill {
+      background: rgba(22, 163, 74, 0.14); border: 1px solid rgba(34, 197, 94, 0.4);
+      color: #86efac; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 600;
     }
-    ::-webkit-scrollbar-thumb {
-      background: #334155;
-      border-radius: 4px;
+
+    /* Hero & Search */
+    .hero {
+      background: linear-gradient(135deg, rgba(19, 32, 53, 0.95), rgba(10, 18, 32, 0.95));
+      border: 1px solid var(--border); border-radius: 14px; padding: 18px; margin-bottom: 14px;
     }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #3b82f6;
+    .hero p { color: var(--text-muted); font-size: 14px; margin-bottom: 14px; }
+    .search-box {
+      width: 100%; background: var(--bg-main); border: 1px solid var(--border);
+      color: var(--text-main); padding: 12px 14px; border-radius: 10px; font-size: 14px; outline: none;
+    }
+    .search-box:focus { border-color: var(--accent-2); }
+
+    /* Main Tabs */
+    .cat-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .cat-btn {
+      background: var(--bg-card); border: 1px solid var(--border); color: var(--text-main);
+      padding: 9px 14px; border-radius: 9px; font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .cat-btn:hover, .cat-btn.active { background: var(--accent); border-color: var(--accent-2); color: #fff; }
+
+    /* Section Headings */
+    .section-head {
+      display: flex; align-items: center; justify-content: space-between;
+      margin: 18px 0 10px; gap: 10px; flex-wrap: wrap;
+    }
+    .section-title { font-size: 16px; font-weight: 700; color: #fff; }
+    .section-note { font-size: 12px; color: var(--text-muted); }
+
+    /* Direct Open Shortcuts Grid */
+    .shortcuts-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
+      gap: 10px; margin-bottom: 18px;
+    }
+    .shortcut-card {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px;
+      padding: 10px 12px; text-decoration: none; color: var(--text-main); font-size: 13px; font-weight: 600;
+    }
+    .shortcut-card:hover { border-color: var(--accent-2); background: var(--bg-soft); }
+    .shortcut-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .app-logo {
+      width: 30px; height: 30px; border-radius: 8px; display: inline-flex;
+      align-items: center; justify-content: center; font-size: 12px; font-weight: 800; color: #fff; flex-shrink: 0;
+    }
+    .shortcut-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .shortcut-tag {
+      font-size: 10px; color: var(--accent-2); background: rgba(0, 194, 255, 0.12);
+      padding: 2px 7px; border-radius: 6px; white-space: nowrap; font-weight: 700;
+    }
+
+    /* Feed Cards with Photo & Credentials */
+    .feed-list { display: flex; flex-direction: column; gap: 12px; }
+    .item-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; display: flex; gap: 14px; align-items: flex-start;
+    }
+    .item-thumb {
+      width: 92px; height: 92px; border-radius: 10px; object-fit: cover;
+      border: 1px solid var(--border); background: var(--bg-soft); flex-shrink: 0;
+    }
+    .item-body { flex: 1; min-width: 0; }
+    .item-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 6px; }
+    .badge {
+      font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px;
+      background: rgba(37, 137, 255, 0.16); color: #7cc0ff; border: 1px solid rgba(37, 137, 255, 0.35);
+    }
+    .meta { font-size: 12px; color: var(--text-muted); }
+    .item-title { font-size: 16px; font-weight: 700; color: #fff; margin-bottom: 5px; }
+    .item-desc { font-size: 13px; color: var(--text-muted); margin-bottom: 10px; }
+
+    .creds-box { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .cred-chip {
+      background: var(--bg-soft); border: 1px solid var(--border); border-radius: 8px;
+      padding: 5px 10px; font-size: 12px; color: #dce9ff; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .copy-mini {
+      background: rgba(37, 137, 255, 0.22); color: #93c5fd; border: 1px solid rgba(37, 137, 255, 0.45);
+      border-radius: 5px; padding: 1px 6px; font-size: 10px; font-weight: 700; cursor: pointer;
+    }
+
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; padding: 8px 13px;
+      border-radius: 8px; font-size: 12px; font-weight: 700; text-decoration: none;
+      color: #fff; border: none; cursor: pointer;
+    }
+    .btn-mf { background: var(--mf); }
+    .btn-mega { background: var(--mega); }
+    .btn-gdrive { background: var(--gdrive); }
+    .btn-direct { background: var(--direct); color: #04121f; }
+    .btn-dl { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #04121f; }
+    .btn-del { background: rgba(239, 68, 68, 0.18); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.4); }
+
+    /* Footer & + Button */
+    .footer {
+      margin-top: 24px; padding: 16px; display: flex; align-items: center;
+      justify-content: space-between; gap: 10px; font-size: 12px; color: var(--text-muted);
+      border-top: 1px solid var(--border);
+    }
+    .owner-plus-btn {
+      width: 28px; height: 28px; border-radius: 8px; background: var(--bg-card);
+      border: 1px solid var(--border); color: var(--text-muted); font-size: 16px;
+      font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+    }
+    .owner-plus-btn:hover { border-color: var(--accent-2); color: #fff; }
+
+    /* Admin Modal */
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(2, 6, 14, 0.85); display: none;
+      align-items: center; justify-content: center; padding: 16px; z-index: 999; overflow-y: auto;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      width: 100%; max-width: 600px; background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px; max-height: 92vh; overflow-y: auto;
+    }
+    .modal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+    .modal-head h3 { font-size: 17px; color: #fff; }
+    .close-btn { background: transparent; border: none; color: var(--text-muted); font-size: 20px; cursor: pointer; }
+    .field { margin-bottom: 10px; }
+    .field label { display: block; font-size: 12px; font-weight: 600; color: var(--text-muted); margin-bottom: 4px; }
+    .field input, .field select {
+      width: 100%; background: var(--bg-main); border: 1px solid var(--border);
+      color: var(--text-main); padding: 9px 11px; border-radius: 8px; font-size: 13px; outline: none;
+    }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+    .status-msg {
+      margin-top: 10px; font-size: 12px; padding: 9px 11px; border-radius: 8px;
+      background: var(--bg-soft); color: #93c5fd; display: none;
+    }
+    .status-msg.show { display: block; }
+
+    @media (max-width: 640px) {
+      .item-card { flex-direction: column; }
+      .item-thumb { width: 100%; height: 150px; }
+      .grid-2, .grid-3 { grid-template-columns: 1fr; }
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col">
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-badge">SR</div>
+        <div>
+          <div class="brand-title">SR MobilTech</div>
+          <div class="brand-sub">SRMobileTech • APK Bypass • Software PC • Unlock Tools Free • Driver</div>
+        </div>
+      </div>
+      <div class="mode-pill">Only Download • Instant Access</div>
+    </header>
 
-  <!-- Top Announcement Bar -->
-  <div class="bg-gradient-to-r from-blue-700 via-indigo-700 to-blue-800 text-white text-xs py-2 px-4 text-center font-medium">
-    <i class="fa-solid fa-bolt text-yellow-300 mr-1.5"></i>
-    100% Tested Flash Files, Dump Files, FRP Bypass & GSM Unlocking Tools | Daily Updated
+    <section class="hero">
+      <p>SR MobilTech (SRMobileTech) — Direct Open FRP shortcuts, Software PC, Unlock Tools Free, and Drivers with instant download links.</p>
+      <input type="text" id="searchInput" class="search-box" placeholder="Search SR MobilTech, APK Bypass, Software PC, Unlock Tools Free, Driver, EasyShare, ShareMe..." />
+    </section>
+
+    <div class="cat-bar" id="categoryBar"></div>
+
+    <div id="shortcutsSection">
+      <div class="section-head">
+        <h2 class="section-title">APK Bypass • Direct Open Shortcuts</h2>
+        <span class="section-note">Tap to open app / setting</span>
+      </div>
+      <div class="shortcuts-grid" id="shortcutsGrid"></div>
+    </div>
+
+    <div class="section-head">
+      <h2 class="section-title" id="feedHeading">Downloads & Tools</h2>
+      <span class="section-note" id="resultCount">Showing items</span>
+    </div>
+    <div class="feed-list" id="feedList"></div>
+
+    <footer class="footer">
+      <span>SR MobilTech (SRMobileTech) • Only Download Portal</span>
+      <button class="owner-plus-btn" id="openPlusBtn" title="Owner Upload Panel">+</button>
+    </footer>
   </div>
 
-  <!-- Navbar -->
-  <header class="sticky top-0 z-40 bg-[#0f172a]/95 backdrop-blur border-b border-slate-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-      <a href="#" class="flex items-center gap-3 shrink-0">
-        <div class="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center shadow-lg shadow-blue-600/30">
-          <i class="fa-solid fa-microchip text-white text-lg"></i>
-        </div>
-        <div>
-          <span class="text-xl font-extrabold tracking-tight text-white">SR <span class="text-blue-500">MobilTech</span></span>
-          <p class="text-[10px] text-slate-400 -mt-1 tracking-wider uppercase">GSM Firmware & Tools Hub</p>
-        </div>
-      </a>
-
-      <div class="hidden md:flex flex-1 max-w-md relative">
-        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
-        <input
-          type="text"
-          id="searchInput"
-          placeholder="Search model (e.g. CPH2333, Redmi, UnlockTool)..."
-          class="w-full bg-slate-900 border border-slate-700 focus:border-blue-500 rounded-xl pl-10 pr-4 py-2 text-sm text-white placeholder-slate-400 focus:outline-none transition"
-        />
+  <div class="modal-backdrop" id="ownerModal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>SR MobilTech • Owner Upload Panel</h3>
+        <button class="close-btn" id="closeModalBtn">&times;</button>
       </div>
 
-      <div class="flex items-center gap-3">
-        <button
-          onclick="openUploadModal()"
-          class="bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold px-4 py-2 rounded-xl flex items-center gap-2 shadow-lg shadow-blue-600/25 transition cursor-pointer"
-        >
-          <i class="fa-solid fa-cloud-arrow-up"></i>
-          <span>+ Upload File</span>
-        </button>
+      <div id="pinStep">
+        <div class="field">
+          <label for="ownerPinInput">Enter Owner PIN</label>
+          <input type="password" id="ownerPinInput" placeholder="Enter PIN (7860)" />
+        </div>
+        <button class="btn btn-dl" id="unlockBtn" style="width:100%;">Unlock Panel</button>
       </div>
+
+      <div id="panelStep" style="display:none;">
+        <div class="grid-2">
+          <div class="field">
+            <label for="ghTokenInput">GitHub Token (Saved in Browser)</label>
+            <input type="password" id="ghTokenInput" placeholder="ghp_xxxxxxxxxxxx" />
+          </div>
+          <div class="field">
+            <label for="folderInput">Section / Category</label>
+            <input type="text" id="folderInput" list="sectionList" placeholder="e.g. Software PC, Unlock Tools Free, Driver" />
+            <datalist id="sectionList">
+              <option value="Software PC"></option>
+              <option value="Unlock Tools Free"></option>
+              <option value="Driver"></option>
+              <option value="APK Bypass"></option>
+            </datalist>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="itemTitleInput">Tool / Software / Driver Title</label>
+          <input type="text" id="itemTitleInput" placeholder="e.g. UnlockTool / MTK Bypass / Qualcomm 9008 Driver" />
+        </div>
+
+        <div class="field">
+          <label for="itemDescInput">Short Details / Note</label>
+          <input type="text" id="itemDescInput" placeholder="Version, supported OS/models, or usage note" />
+        </div>
+
+        <div class="grid-3">
+          <div class="field">
+            <label for="rarPassInput">RAR / Zip Password</label>
+            <input type="text" id="rarPassInput" placeholder="e.g. sr-mobiltech" />
+          </div>
+          <div class="field">
+            <label for="userIdInput">User ID / Login ID</label>
+            <input type="text" id="userIdInput" placeholder="e.g. demo_user" />
+          </div>
+          <div class="field">
+            <label for="passInput">Tool Password</label>
+            <input type="text" id="passInput" placeholder="e.g. 123456" />
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="field">
+            <label for="photoUploadInput">Tool Photo Upload (Optional)</label>
+            <input type="file" id="photoUploadInput" accept="image/*" />
+          </div>
+          <div class="field">
+            <label for="photoUrlInput">Or Photo Image Link (Optional)</label>
+            <input type="url" id="photoUrlInput" placeholder="https://..." />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="fileUploadInput">Upload File Directly to GitHub (Optional)</label>
+          <input type="file" id="fileUploadInput" />
+        </div>
+
+        <div class="grid-2">
+          <div class="field">
+            <label for="mfLinkInput">MediaFire Download Link</label>
+            <input type="url" id="mfLinkInput" placeholder="https://www.mediafire.com/..." />
+          </div>
+          <div class="field">
+            <label for="megaLinkInput">Mega.nz Download Link</label>
+            <input type="url" id="megaLinkInput" placeholder="https://mega.nz/..." />
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="field">
+            <label for="gdriveLinkInput">Google Drive Link</label>
+            <input type="url" id="gdriveLinkInput" placeholder="https://drive.google.com/..." />
+          </div>
+          <div class="field">
+            <label for="directLinkInput">Direct Download Link</label>
+            <input type="url" id="directLinkInput" placeholder="https://..." />
+          </div>
+        </div>
+
+        <div class="actions" style="margin-top:8px;">
+          <button class="btn btn-dl" id="publishBtn" style="flex:1;">Publish for Public</button>
+          <button class="btn btn-del" id="lockBtn">Lock</button>
+        </div>
+      </div>
+
+      <div class="status-msg" id="modalStatus"></div>
     </div>
-
-    <div class="md:hidden px-4 pb-3">
-      <div class="relative">
-        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
-        <input
-          type="text"
-          id="searchInputMobile"
-          placeholder="Search model, chipset, or tool..."
-          class="w-full bg-slate-900 border border-slate-700 focus:border-blue-500 rounded-xl pl-10 pr-4 py-2 text-sm text-white placeholder-slate-400 focus:outline-none"
-        />
-      </div>
-    </div>
-  </header>
-
-  <!-- Hero Section -->
-  <section class="relative overflow-hidden border-b border-slate-800/80 bg-gradient-to-b from-slate-900 to-[#0b0f19] py-10 px-4">
-    <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-8">
-      <div class="max-w-2xl">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-semibold mb-4">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          High-Speed Mirrors: MediaFire • Mega.nz • Google Drive
-        </div>
-        <h1 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight mb-3">
-          Tested Mobile Firmware, <span class="text-blue-500">Dead Boot Repair</span> & GSM Tools
-        </h1>
-        <p class="text-slate-400 text-sm sm:text-base mb-6">
-          Download verified Stock ROMs, ISP Pinouts, EMMC/UFS Dumps, DA/Auth Files, and professional servicing tools with multi-server mirror links.
-        </p>
-        <div class="flex flex-wrap gap-3">
-          <button onclick="openUploadModal()" class="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-5 py-2.5 rounded-xl text-sm flex items-center gap-2 transition cursor-pointer">
-            <i class="fa-solid fa-plus"></i> Upload New Firmware / Link
-          </button>
-          <a href="#filesSection" class="bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold px-5 py-2.5 rounded-xl text-sm flex items-center gap-2 transition">
-            <i class="fa-solid fa-folder-open text-blue-400"></i> Browse Files
-          </a>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-3 w-full lg:w-auto shrink-0">
-        <div class="bg-slate-900/90 border border-slate-800 p-4 rounded-2xl">
-          <div class="text-2xl font-extrabold text-white" id="totalFilesCount">0</div>
-          <div class="text-xs text-slate-400 mt-0.5">Total Files Listed</div>
-        </div>
-        <div class="bg-slate-900/90 border border-slate-800 p-4 rounded-2xl">
-          <div class="text-2xl font-extrabold text-emerald-400">100%</div>
-          <div class="text-xs text-slate-400 mt-0.5">Tested & Virus-Free</div>
-        </div>
-        <div class="bg-slate-900/90 border border-slate-800 p-4 rounded-2xl">
-          <div class="text-2xl font-extrabold text-blue-400">4 Mirrors</div>
-          <div class="text-xs text-slate-400 mt-0.5">MF / Mega / GDrive</div>
-        </div>
-        <div class="bg-slate-900/90 border border-slate-800 p-4 rounded-2xl">
-          <div class="text-2xl font-extrabold text-amber-400">24/7</div>
-          <div class="text-xs text-slate-400 mt-0.5">Instant Direct Access</div>
-        </div>
-      </div>
-    </div>
-  </section><!-- Main Content -->
-  <main id="filesSection" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
-    <div class="flex items-center justify-between flex-wrap gap-4 mb-6">
-      <div class="flex items-center gap-2 overflow-x-auto pb-1" id="categoryTabs">
-        <button data-cat="All" class="cat-btn active px-4 py-2 rounded-xl text-xs font-semibold bg-blue-600 text-white transition cursor-pointer">All Files</button>
-        <button data-cat="Stock Firmware" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-800/80 text-slate-300 hover:bg-slate-700 transition cursor-pointer">Stock Firmware</button>
-        <button data-cat="GSM Tools" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-800/80 text-slate-300 hover:bg-slate-700 transition cursor-pointer">GSM Tools</button>
-        <button data-cat="Dump & Pinout" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-800/80 text-slate-300 hover:bg-slate-700 transition cursor-pointer">Dump & Pinout</button>
-        <button data-cat="DA & Auth Files" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-800/80 text-slate-300 hover:bg-slate-700 transition cursor-pointer">DA & Auth Files</button>
-        <button data-cat="USB Drivers" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-800/80 text-slate-300 hover:bg-slate-700 transition cursor-pointer">USB Drivers</button>
-      </div>
-
-      <div class="text-xs text-slate-400">
-        Showing <span id="visibleCount" class="text-white font-semibold">0</span> results
-      </div>
-    </div>
-
-    <div id="fileList" class="space-y-3"></div>
-
-    <div id="emptyState" class="hidden text-center py-16 bg-slate-900/50 border border-slate-800 rounded-2xl">
-      <i class="fa-solid fa-box-open text-4xl text-slate-600 mb-3"></i>
-      <h3 class="text-lg font-bold text-white">No files found</h3>
-      <p class="text-sm text-slate-400 mt-1">Try another search keyword or upload a new firmware file.</p>
-    </div>
-  </main>
-
-  <!-- Footer -->
-  <footer class="bg-[#080b12] border-t border-slate-800/80 py-8 px-4 mt-12">
-    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-      <div class="flex items-center gap-2">
-        <i class="fa-solid fa-microchip text-blue-500 text-base"></i>
-        <span class="font-bold text-slate-200">SR MobilTech</span>
-        <span>• Mobile Firmware & Servicing Database</span>
-      </div>
-      <div>
-        All files are tested before upload. Always backup NVRAM/Security before flashing.
-      </div>
-    </div>
-  </footer>
-
-  <!-- UPLOAD MODAL -->
-  <div id="uploadModal" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
-    <div class="bg-[#111827] border border-slate-700 rounded-2xl max-w-xl w-full p-6 shadow-2xl my-8">
-      <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-5">
-        <div class="flex items-center gap-2.5">
-          <div class="w-9 h-9 rounded-lg bg-blue-600/20 text-blue-400 flex items-center justify-center">
-            <i class="fa-solid fa-cloud-arrow-up"></i>
-          </div>
-          <div>
-            <h2 class="text-lg font-bold text-white">Upload Firmware / Tool Link</h2>
-            <p class="text-xs text-slate-400">Add MediaFire, Mega.nz, Google Drive or Direct links</p>
-          </div>
-        </div>
-        <button onclick="closeUploadModal()" class="text-slate-400 hover:text-white text-lg cursor-pointer">
-          <i class="fa-solid fa-xmark"></i>
-        </button>
-      </div>
-
-      <form id="uploadForm" class="space-y-4">
-        <div>
-          <label class="block text-xs font-semibold text-slate-300 mb-1">File / Firmware Title *</label>
-          <input type="text" id="fTitle" required placeholder="e.g. OPPO A96 CPH2333 Official Stock ROM" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none" />
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <div>
-            <label class="block text-xs font-semibold text-slate-300 mb-1">Category *</label>
-            <select id="fCategory" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none">
-              <option value="Stock Firmware">Stock Firmware</option>
-              <option value="GSM Tools">GSM Tools</option>
-              <option value="Dump & Pinout">Dump & Pinout</option>
-              <option value="DA & Auth Files">DA & Auth Files</option>
-              <option value="USB Drivers">USB Drivers</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs font-semibold text-slate-300 mb-1">Chipset / CPU *</label>
-            <input type="text" id="fChipset" required placeholder="e.g. Qualcomm / MTK" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none" />
-          </div>
-          <div>
-            <label class="block text-xs font-semibold text-slate-300 mb-1">File Size *</label>
-            <input type="text" id="fSize" required placeholder="e.g. 4.2 GB" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none" />
-          </div>
-        </div>
-
-        <div>
-          <label class="block text-xs font-semibold text-slate-300 mb-1">Description / Notes</label>
-          <input type="text" id="fDesc" placeholder="e.g. Tested on dead boot, Android 13, QFIL / UnlockTool flashable" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none" />
-        </div>
-
-        <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4 space-y-3">
-          <div class="text-xs font-bold text-blue-400 uppercase tracking-wider flex items-center gap-1.5">
-            <i class="fa-solid fa-link"></i> Download Mirror Links (Add at least 1)
-          </div>
-
-          <div>
-            <label class="block text-xs text-sky-400 font-medium mb-1">
-              <i class="fa-solid fa-fire mr-1"></i> MediaFire Link
-            </label>
-            <input type="url" id="fMediafire" placeholder="https://www.mediafire.com/file/..." class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white focus:border-sky-500 focus:outline-none" />
-          </div>
-
-          <div>
-            <label class="block text-xs text-red-400 font-medium mb-1">
-              <i class="fa-solid fa-cloud mr-1"></i> Mega.nz Link
-            </label>
-            <input type="url" id="fMega" placeholder="https://mega.nz/file/..." class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white focus:border-red-500 focus:outline-none" />
-          </div>
-
-          <div>
-            <label class="block text-xs text-emerald-400 font-medium mb-1">
-              <i class="fa-brands fa-google-drive mr-1"></i> Google Drive Link
-            </label>
-            <input type="url" id="fGdrive" placeholder="https://drive.google.com/file/d/..." class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white focus:border-emerald-500 focus:outline-none" />
-          </div>
-
-          <div>
-            <label class="block text-xs text-amber-400 font-medium mb-1">
-              <i class="fa-solid fa-server mr-1"></i> Direct Server / GitHub Link
-            </label>
-            <input type="url" id="fDirect" placeholder="https://..." class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white focus:border-amber-500 focus:outline-none" />
-          </div>
-        </div>
-
-        <div class="flex items-center justify-end gap-3 pt-2">
-          <button type="button" onclick="closeUploadModal()" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-300 hover:bg-slate-800 cursor-pointer">Cancel</button>
-          <button type="submit" class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-blue-600 hover:bg-blue-500 text-white shadow-lg shadow-blue-600/25 cursor-pointer">
-            Publish File
-          </button>
-        </div>
-      </form>
-    </div>
-  </div><!-- DOWNLOAD MIRROR MODAL -->
-  <div id="downloadModal" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-[#111827] border border-slate-700 rounded-2xl max-w-md w-full p-6 shadow-2xl">
-      <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-4">
-        <h3 class="text-base font-bold text-white pr-4" id="dlModalTitle">File Name</h3>
-        <button onclick="closeDownloadModal()" class="text-slate-400 hover:text-white text-lg cursor-pointer">
-          <i class="fa-solid fa-xmark"></i>
-        </button>
-      </div>
-
-      <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3.5 mb-5 text-xs space-y-1.5">
-        <div class="flex justify-between">
-          <span class="text-slate-400">Category:</span>
-          <span class="text-white font-semibold" id="dlModalCat">-</span>
-        </div>
-        <div class="flex justify-between">
-          <span class="text-slate-400">Chipset:</span>
-          <span class="text-blue-400 font-semibold" id="dlModalChip">-</span>
-        </div>
-        <div class="flex justify-between">
-          <span class="text-slate-400">File Size:</span>
-          <span class="text-emerald-400 font-semibold" id="dlModalSize">-</span>
-        </div>
-        <div class="flex justify-between items-center pt-1 border-t border-slate-800">
-          <span class="text-slate-400">MD5 Checksum:</span>
-          <button onclick="copyMd5()" class="mono text-[11px] text-slate-300 hover:text-blue-400 flex items-center gap-1 cursor-pointer" title="Click to copy">
-            <span id="dlModalMd5">8f94e2c1a4d7b09e</span>
-            <i class="fa-regular fa-copy"></i>
-          </button>
-        </div>
-      </div>
-
-      <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-3">Select Download Mirror:</p>
-      <div id="mirrorButtons" class="space-y-2.5"></div>
-    </div>
-  </div>
-
-  <!-- Toast Notification -->
-  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-emerald-600 text-white text-xs font-semibold px-4 py-3 rounded-xl shadow-xl flex items-center gap-2">
-    <i class="fa-solid fa-circle-check"></i>
-    <span id="toastMsg">Action completed!</span>
   </div>
 
   <script>
-    const defaultFiles = [
+    const GITHUB_OWNER = "rehmansyedkgn-hub";
+    const GITHUB_REPO = "sr-mobiltech";
+    const GITHUB_BRANCH = "main";
+    const DATA_FILE_PATH = "data.json";
+    const OWNER_PIN = "7860";
+
+    const MAIN_SECTIONS = [
+      "All Items",
+      "APK Bypass",
+      "Software PC",
+      "Unlock Tools Free",
+      "Driver"
+    ];
+
+    const directShortcuts = [
+      { title: "Open Settings", tag: "Settings", logoText: "⚙", logoBg: "linear-gradient(135deg,#2563eb,#06b6d4)", url: "intent:#Intent;action=android.settings.SETTINGS;end" },
+      { title: "Open YouTube", tag: "YouTube", logoText: "▶", logoBg: "linear-gradient(135deg,#dc2626,#ef4444)", url: "vnd.youtube://www.youtube.com/" },
+      { title: "Open Google Search", tag: "Google", logoText: "G", logoBg: "linear-gradient(135deg,#2563eb,#ef4444)", url: "googleapp://search" },
+      { title: "Open Google Assistant", tag: "Assistant", logoText: "GA", logoBg: "linear-gradient(135deg,#2563eb,#eab308)", url: "intent:#Intent;action=android.intent.action.VOICE_COMMAND;end" },
+      { title: "Open Google Maps", tag: "Maps", logoText: "📍", logoBg: "linear-gradient(135deg,#16a34a,#2563eb)", url: "geo:0,0?q=" },
+      { title: "Open Phone-Dialer", tag: "Dialer", logoText: "📞", logoBg: "linear-gradient(135deg,#059669,#10b981)", url: "tel:*#0*#" },
+      { title: "SET Screen Lock", tag: "Lock / PIN", logoText: "🔒", logoBg: "linear-gradient(135deg,#ea580c,#f59e0b)", url: "intent://com.google.android.gms/#Intent;scheme=promote_smartlock_scheme;end" },
+      { title: "Open Galaxy Store", tag: "Samsung", logoText: "🛍", logoBg: "linear-gradient(135deg,#7c3aed,#ec4899)", url: "samsungapps://MainPage" },
+      { title: "Alliance Shield Galaxy Store", tag: "Galaxy Store", logoText: "AS", logoBg: "linear-gradient(135deg,#d97706,#ef4444)", url: "samsungapps://ProductDetail/com.rrivenx.shieldx" },
+      { title: "Files Shortcut (Galaxy Store)", tag: "Files", logoText: "📁", logoBg: "linear-gradient(135deg,#f59e0b,#fbbf24)", url: "samsungapps://ProductDetail/com.marc.files" },
+      { title: "S9 Launcher OS13 (Galaxy Store)", tag: "Launcher", logoText: "S9", logoBg: "linear-gradient(135deg,#111827,#3b82f6)", url: "samsungapps://ProductDetail/com.s9launcher.galaxy" },
+      { title: "XShare Galaxy Store", tag: "XShare", logoText: "XS", logoBg: "linear-gradient(135deg,#0284c7,#0ea5e9)", url: "samsungapps://Search?word=XShare" },
+      { title: "Open Smart Switch", tag: "Samsung", logoText: "S", logoBg: "linear-gradient(135deg,#2563eb,#60a5fa)", url: "intent://com.sec.android.easyMover/#Intent;scheme=android-app;end" },
+      { title: "Open Alliance Shield", tag: "Shield", logoText: "🛡", logoBg: "linear-gradient(135deg,#b91c1c,#f97316)", url: "intent://com.rrivenx.shieldx/#Intent;scheme=android-app;end" },
+      { title: "Open EasyShare Vivo", tag: "Vivo", logoText: "ES", logoBg: "linear-gradient(135deg,#0284c7,#38bdf8)", url: "intent://com.vivo.easyshare/#Intent;scheme=android-app;end" },
+      { title: "Open ShareMe Xiaomi", tag: "Xiaomi", logoText: "SM", logoBg: "linear-gradient(135deg,#0ea5e9,#0284c7)", url: "intent://com.xiaomi.midrop/#Intent;scheme=android-app;end" },
+      { title: "Open Phone Clone Oppo", tag: "Oppo / Realme", logoText: "⇄", logoBg: "linear-gradient(135deg,#16a34a,#0284c7)", url: "intent://com.coloros.backuprestore/#Intent;scheme=android-app;end" },
+      { title: "Clone Phone OnePlus", tag: "OnePlus", logoText: "⇄", logoBg: "linear-gradient(135deg,#dc2626,#111827)", url: "intent://com.oneplus.backuprestore/#Intent;scheme=android-app;end" },
+      { title: "Open Xshare Mini Infinix & Tecno", tag: "Infinix/Tecno", logoText: "XM", logoBg: "linear-gradient(135deg,#2563eb,#0ea5e9)", url: "intent://com.transsion.xshare/#Intent;scheme=android-app;end" },
+      { title: "Motorola Moto", tag: "Moto", logoText: "M", logoBg: "linear-gradient(135deg,#1e3a8a,#3b82f6)", url: "intent://com.motorola.ccc.ota/#Intent;scheme=android-app;end" },
+      { title: "Moto Secure", tag: "Moto", logoText: "MS", logoBg: "linear-gradient(135deg,#0f172a,#0284c7)", url: "intent://com.motorola.security/#Intent;scheme=android-app;end" },
+      { title: "Moto Hello You", tag: "Moto", logoText: "💬", logoBg: "linear-gradient(135deg,#1e293b,#0ea5e9)", url: "intent://com.motorola.helloyou/#Intent;scheme=android-app;end" },
+      { title: "Motorola Launcher", tag: "Launcher", logoText: "M", logoBg: "linear-gradient(135deg,#dc2626,#e11d48)", url: "intent://com.motorola.launcher3/#Intent;scheme=android-app;end" },
+      { title: "ASUS Phone Clone", tag: "ASUS", logoText: "A", logoBg: "linear-gradient(135deg,#2563eb,#38bdf8)", url: "intent://com.asus.datathransfer/#Intent;scheme=android-app;end" },
+      { title: "Open MyFiles App", tag: "My Files", logoText: "📂", logoBg: "linear-gradient(135deg,#eab308,#f59e0b)", url: "intent://com.sec.android.app.myfiles/#Intent;scheme=android-app;end" },
+      { title: "Open Android Files", tag: "Storage", logoText: "📁", logoBg: "linear-gradient(135deg,#059669,#34d399)", url: "intent:#Intent;action=android.intent.action.VIEW;type=resource/folder;end" },
+      { title: "Open Chrome Browser", tag: "Chrome", logoText: "CR", logoBg: "linear-gradient(135deg,#eab308,#22c55e)", url: "googlechrome://navigate?url=https://www.google.com" },
+      { title: "Samsung Internet Browser", tag: "Browser", logoText: "🌐", logoBg: "linear-gradient(135deg,#6366f1,#8b5cf6)", url: "intent://com.sec.android.app.sbrowser/#Intent;scheme=android-app;end" },
+      { title: "Open Calculator", tag: "Calculator", logoText: "±", logoBg: "linear-gradient(135deg,#0284c7,#2563eb)", url: "intent://com.sec.android.app.popupcalculator/#Intent;scheme=android-app;end" },
+      { title: "Open Home Launcher", tag: "Home", logoText: "S", logoBg: "linear-gradient(135deg,#1d4ed8,#3b82f6)", url: "intent:#Intent;action=android.intent.action.MAIN;category=android.intent.category.HOME;end" },
+      { title: "Open Accessibility", tag: "Accessibility", logoText: "♿", logoBg: "linear-gradient(135deg,#0284c7,#2563eb)", url: "intent:#Intent;action=android.settings.ACCESSIBILITY_SETTINGS;end" },
+      { title: "Login Google Account", tag: "Google", logoText: "G", logoBg: "linear-gradient(135deg,#ea4335,#4285f4)", url: "intent:#Intent;action=android.settings.ADD_ACCOUNT_SETTINGS;end" },
+      { title: "Open USB Settings", tag: "USB", logoText: "ψ", logoBg: "linear-gradient(135deg,#475569,#64748b)", url: "intent:#Intent;action=android.hardware.usb.action.USB_STATE;end" },
+      { title: "Open ADB / Dev Options", tag: "ADB", logoText: "ψ", logoBg: "linear-gradient(135deg,#334155,#64748b)", url: "intent:#Intent;action=android.settings.APPLICATION_DEVELOPMENT_SETTINGS;end" },
+      { title: "Open Package Disabler", tag: "Disabler", logoText: "PD", logoBg: "linear-gradient(135deg,#0d9488,#14b8a6)", url: "intent://com.ospolice.packagedisablerpremium/#Intent;scheme=android-app;end" }
+    ];
+
+    const defaultItems = [
       {
-        id: 1,
-        title: "OPPO A96 (CPH2333) Official Stock ROM Dead Boot Repair",
-        category: "Stock Firmware",
-        chipset: "Qualcomm SM6225",
-        size: "4.65 GB",
-        desc: "Tested QFIL / UnlockTool package. Fixes hang on logo, dead boot & baseband unknown.",
-        date: "2026-12-10",
-        md5: "a94c8e12b70f4d19",
-        userAdded: false,
-        mirrors: {
-          mediafire: "https://www.mediafire.com",
-          mega: "https://mega.nz",
-          gdrive: "https://drive.google.com",
-          direct: ""
-        }
+        title: "Alliance Shield.Apk",
+        category: "APK Bypass",
+        photo: "",
+        desc: "Alliance Shield APK for Android FRP workflow.",
+        rarPass: "",
+        userId: "",
+        pass: "",
+        downloadUrl: "#",
+        mirrors: { mf: "#", mega: "#", gdrive: "#", direct: "#" }
       },
       {
-        id: 2,
-        title: "SR Tool MTK Universal v2.4 (ADB / Fastboot / Meta / FRP)",
-        category: "GSM Tools",
-        chipset: "MediaTek All-In-One",
-        size: "148 MB",
-        desc: "One-click BROM/Preloader FRP reset, Bootloader unlock, NV backup & Meta mode utility.",
-        date: "2026-12-09",
-        md5: "f12d9a84c3e701b5",
-        userAdded: false,
-        mirrors: {
-          mediafire: "https://www.mediafire.com",
-          mega: "https://mega.nz",
-          gdrive: "",
-          direct: "https://github.com"
-        }
+        title: "FRP Bypass.Apk & FRP Bypass Android 7.Apk",
+        category: "APK Bypass",
+        photo: "",
+        desc: "Classic FRP Bypass APK and Android 7 FRP Bypass APK.",
+        rarPass: "",
+        userId: "",
+        pass: "",
+        downloadUrl: "#",
+        mirrors: { mf: "#", mega: "#", gdrive: "#", direct: "#" }
       },
       {
-        id: 3,
-        title: "MediaTek All-In-One DA, Auth & Preloader Collection 2026",
-        category: "DA & Auth Files",
-        chipset: "MediaTek MT6765 / MT6833",
-        size: "320 MB",
-        desc: "Verified Download Agent (DA) and Auth bypass files for Oppo, Vivo, Xiaomi & Infinix.",
-        date: "2026-12-07",
-        md5: "7c31b90e4a2d88f1",
-        userAdded: false,
-        mirrors: {
-          mediafire: "https://www.mediafire.com",
-          mega: "",
-          gdrive: "https://drive.google.com",
-          direct: ""
-        }
+        title: "Google Account Manager (GAM) 5.0 / 6.0 / 7.0 / 8.0 / 8-9-10.Apk",
+        category: "APK Bypass",
+        photo: "",
+        desc: "Google Account Manager APKs for Android 5 to 10.",
+        rarPass: "",
+        userId: "",
+        pass: "",
+        downloadUrl: "#",
+        mirrors: { mf: "#", mega: "#", gdrive: "#", direct: "#" }
       },
       {
-        id: 4,
-        title: "Redmi Note 11 (Spes) EMMC / UFS Dump + ISP Pinout",
-        category: "Dump & Pinout",
-        chipset: "Qualcomm Snapdragon 680",
-        size: "1.85 GB",
-        desc: "Full 1GB ROM1 + Security partitions dump tested with EasyJTAG Plus & UFI Box.",
-        date: "2026-12-05",
-        md5: "3e88d12a9c4b7702",
-        userAdded: false,
-        mirrors: {
-          mediafire: "",
-          mega: "https://mega.nz",
-          gdrive: "https://drive.google.com",
-          direct: ""
-        }
-      },
-      {
-        id: 5,
-        title: "All-in-One Qualcomm 9008, MTK VCOM & Apple DFU Drivers Pack",
-        category: "USB Drivers",
-        chipset: "Windows 10 / 11 (64-bit)",
-        size: "95 MB",
-        desc: "Digitally signed USB drivers for QDLoader 9008, MediaTek Preloader, Samsung & iOS.",
-        date: "2026-12-02",
-        md5: "9b40e71c2d5a63f8",
-        userAdded: false,
-        mirrors: {
-          mediafire: "https://www.mediafire.com",
-          mega: "https://mega.nz",
-          gdrive: "https://drive.google.com",
-          direct: "https://github.com"
-        }
+        title: "QuickShortcutMaker.Apk & Test DPC.Apk",
+        category: "APK Bypass",
+        photo: "",
+        desc: "QuickShortcutMaker and Test DPC APKs.",
+        rarPass: "",
+        userId: "",
+        pass: "",
+        downloadUrl: "#",
+        mirrors: { mf: "#", mega: "#", gdrive: "#", direct: "#" }
       }
     ];
 
-    let files = JSON.parse(localStorage.getItem("sr_mobiltech_files")) || defaultFiles;
-    let currentCategory = "All";
-    let searchQuery = "";
+    let allItems = [...defaultItems];
+    let activeCategory = "All Items";
 
-    function saveFiles() {
-      localStorage.setItem("sr_mobiltech_files", JSON.stringify(files));
+    const shortcutsSection = document.getElementById("shortcutsSection");
+    const shortcutsGrid = document.getElementById("shortcutsGrid");
+    const feedList = document.getElementById("feedList");
+    const feedHeading = document.getElementById("feedHeading");
+    const searchInput = document.getElementById("searchInput");
+    const categoryBar = document.getElementById("categoryBar");
+    const resultCount = document.getElementById("resultCount");
+
+    function renderCategoryTabs() {
+      categoryBar.innerHTML = MAIN_SECTIONS.map(cat => `
+        <button class="cat-btn ${cat === activeCategory ? "active" : ""}" data-cat="${cat}">
+          ${cat}
+        </button>
+      `).join("");
     }
 
-    function showToast(msg) {
-      const toast = document.getElementById("toast");
-      document.getElementById("toastMsg").textContent = msg;
-      toast.classList.remove("hidden");
-      setTimeout(() => toast.classList.add("hidden"), 2800);
+    function updateShortcutsVisibility() {
+      const show = (activeCategory === "All Items" || activeCategory === "APK Bypass");
+      shortcutsSection.style.display = show ? "block" : "none";
     }
 
-    function renderFiles() {
-      const list = document.getElementById("fileList");
-      const empty = document.getElementById("emptyState");
-      document.getElementById("totalFilesCount").textContent = files.length;
+    function renderShortcuts() {
+      const q = searchInput.value.trim().toLowerCase();
+      const list = !q
+        ? directShortcuts
+        : directShortcuts.filter(s => s.title.toLowerCase().includes(q) || s.tag.toLowerCase().includes(q));
 
-      const filtered = files.filter(f => {
-        const matchCat = currentCategory === "All" || f.category === currentCategory;
-        const q = searchQuery.toLowerCase();
-        const matchSearch =
-          f.title.toLowerCase().includes(q) ||
-          f.chipset.toLowerCase().includes(q) ||
-          f.category.toLowerCase().includes(q) ||
-          (f.desc && f.desc.toLowerCase().includes(q));
-        return matchCat && matchSearch;
+      shortcutsGrid.innerHTML = list.map(s => `
+        <a class="shortcut-card" href="${s.url}">
+          <span class="shortcut-left">
+            <span class="app-logo" style="background:${s.logoBg};">${s.logoText}</span>
+            <span class="shortcut-name">${s.title}</span>
+          </span>
+          <span class="shortcut-tag">${s.tag}</span>
+        </a>
+      `).join("");
+    }
+
+    function copyText(val) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(val);
+      }
+    }
+
+    function renderFeed() {
+      const q = searchInput.value.trim().toLowerCase();
+      feedHeading.textContent = activeCategory === "All Items"
+        ? "Latest Uploads & Downloads"
+        : `${activeCategory} • Downloads`;
+
+      const filtered = allItems.filter(item => {
+        const matchesCat =
+          activeCategory === "All Items" ||
+          (item.category || "").toLowerCase() === activeCategory.toLowerCase();
+        const matchesQuery =
+          !q ||
+          (item.title || "").toLowerCase().includes(q) ||
+          (item.category || "").toLowerCase().includes(q) ||
+          (item.desc || "").toLowerCase().includes(q);
+        return matchesCat && matchesQuery;
       });
 
-      document.getElementById("visibleCount").textContent = filtered.length;
+      resultCount.textContent = `Showing ${filtered.length} items`;
 
       if (filtered.length === 0) {
-        list.innerHTML = "";
-        empty.classList.remove("hidden");
-        return;
-      }
-
-      empty.classList.add("hidden");
-      list.innerHTML = filtered
-        .map(file => {
-          const badges = [];
-          if (file.mirrors.mediafire)
-            badges.push(`<span class="px-2 py-0.5 rounded bg-sky-500/15 text-sky-400 border border-sky-500/20 text-[10px] font-semibold">MediaFire</span>`);
-          if (file.mirrors.mega)
-            badges.push(`<span class="px-2 py-0.5 rounded bg-red-500/15 text-red-400 border border-red-500/20 text-[10px] font-semibold">Mega.nz</span>`);
-          if (file.mirrors.gdrive)
-            badges.push(`<span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/20 text-[10px] font-semibold">Google Drive</span>`);
-          if (file.mirrors.direct)
-            badges.push(`<span class="px-2 py-0.5 rounded bg-amber-500/15 text-amber-400 border border-amber-500/20 text-[10px] font-semibold">Direct</span>`);
-
-          return `
-            <div class="bg-[#111827] hover:bg-[#151e32] border border-slate-800 hover:border-blue-500/40 rounded-2xl p-4 sm:p-5 transition flex flex-col md:flex-row md:items-center justify-between gap-4">
-              <div class="space-y-1.5 flex-1">
-                <div class="flex flex-wrap items-center gap-2">
-                  <span class="px-2.5 py-0.5 rounded-md bg-blue-600/20 text-blue-400 text-[11px] font-semibold">${file.category}</span>
-                  <span class="text-xs text-slate-400"><i class="fa-solid fa-microchip mr-1 text-slate-500"></i>${file.chipset}</span>
-                  <span class="text-xs text-slate-400"><i class="fa-solid fa-hard-drive mr-1 text-slate-500"></i>${file.size}</span>
-                  <span class="text-xs text-slate-500 hidden sm:inline">• ${file.date}</span>
-                </div>
-                <h3 class="text-base sm:text-lg font-bold text-white leading-snug">${file.title}</h3>
-                <p class="text-xs text-slate-400">${file.desc || "Verified and tested firmware package."}</p>
-                <div class="flex flex-wrap items-center gap-1.5 pt-1">
-                  ${badges.join("")}
-                </div>
-              </div>
-
-              <div class="flex items-center gap-2 shrink-0">
-                ${
-                  file.userAdded
-                    ? `<button onclick="deleteFile(${file.id})" title="Delete File" class="p-2.5 rounded-xl bg-red-500/10 hover:bg-red-500/20 text-red-400 border border-red-500/20 transition cursor-pointer">
-                        <i class="fa-solid fa-trash-can text-sm"></i>
-                      </button>`
-                    : ""
-                }
-                <button onclick="openDownloadModal(${file.id})" class="w-full md:w-auto bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm px-5 py-2.5 rounded-xl flex items-center justify-center gap-2 shadow-lg shadow-blue-600/20 transition cursor-pointer">
-                  <i class="fa-solid fa-download"></i>
-                  <span>Download</span>
-                </button>
-              </div>
+        feedList.innerHTML = `
+          <div class="item-card">
+            <div class="item-body">
+              <div class="item-title">No items uploaded in "${activeCategory}" yet</div>
+              <div class="item-desc">Owner can add items using the + button at the bottom.</div>
             </div>
-          `;
-        })
-        .join("");
-    }
-
-    document.querySelectorAll(".cat-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".cat-btn").forEach(b => {
-          b.classList.remove("bg-blue-600", "text-white");
-          b.classList.add("bg-slate-800/80", "text-slate-300");
-        });
-        btn.classList.remove("bg-slate-800/80", "text-slate-300");
-        btn.classList.add("bg-blue-600", "text-white");
-        currentCategory = btn.dataset.cat;
-        renderFiles();
-      });
-    });
-
-    ["searchInput", "searchInputMobile"].forEach(id => {
-      document.getElementById(id).addEventListener("input", e => {
-        searchQuery = e.target.value;
-        renderFiles();
-      });
-    });
-
-    function openUploadModal() {
-      document.getElementById("uploadModal").classList.remove("hidden");
-    }
-    function closeUploadModal() {
-      document.getElementById("uploadModal").classList.add("hidden");
-    }
-
-    document.getElementById("uploadForm").addEventListener("submit", e => {
-      e.preventDefault();
-      const mediafire = document.getElementById("fMediafire").value.trim();
-      const mega = document.getElementById("fMega").value.trim();
-      const gdrive = document.getElementById("fGdrive").value.trim();
-      const direct = document.getElementById("fDirect").value.trim();
-
-      if (!mediafire && !mega && !gdrive && !direct) {
-        alert("Please enter at least one download link (MediaFire, Mega.nz, Google Drive, or Direct).");
+          </div>
+        `;
         return;
       }
 
-      const newFile = {
-        id: Date.now(),
-        title: document.getElementById("fTitle").value.trim(),
-        category: document.getElementById("fCategory").value,
-        chipset: document.getElementById("fChipset").value.trim(),
-        size: document.getElementById("fSize").value.trim(),
-        desc: document.getElementById("fDesc").value.trim(),
-        date: new Date().toISOString().split("T")[0],
-        md5: Math.random().toString(16).substring(2, 18),
-        userAdded: true,
-        mirrors: { mediafire, mega, gdrive, direct }
-      };
+      feedList.innerHTML = filtered.map(item => {
+        const creds = [];
+        if (item.rarPass) {
+          creds.push(`<span class="cred-chip">RAR Pass: <b>${item.rarPass}</b> <button class="copy-mini" onclick="copyText('${item.rarPass.replace(/'/g, "\\'")}')">Copy</button></span>`);
+        }
+        if (item.userId) {
+          creds.push(`<span class="cred-chip">User ID: <b>${item.userId}</b> <button class="copy-mini" onclick="copyText('${item.userId.replace(/'/g, "\\'")}')">Copy</button></span>`);
+        }
+        if (item.pass) {
+          creds.push(`<span class="cred-chip">Password: <b>${item.pass}</b> <button class="copy-mini" onclick="copyText('${item.pass.replace(/'/g, "\\'")}')">Copy</button></span>`);
+        }
 
-      files.unshift(newFile);
-      saveFiles();
-      renderFiles();
-      e.target.reset();
-      closeUploadModal();
-      showToast("File published successfully!");
+        const btns = [];
+        if (item.downloadUrl) btns.push(`<a class="btn btn-dl" href="${item.downloadUrl}" target="_blank" rel="noopener noreferrer">Download</a>`);
+        if (item.mirrors?.mf) btns.push(`<a class="btn btn-mf" href="${item.mirrors.mf}" target="_blank" rel="noopener noreferrer">MediaFire</a>`);
+        if (item.mirrors?.mega) btns.push(`<a class="btn btn-mega" href="${item.mirrors.mega}" target="_blank" rel="noopener noreferrer">Mega.nz</a>`);
+        if (item.mirrors?.gdrive) btns.push(`<a class="btn btn-gdrive" href="${item.mirrors.gdrive}" target="_blank" rel="noopener noreferrer">Google Drive</a>`);
+        if (item.mirrors?.direct) btns.push(`<a class="btn btn-direct" href="${item.mirrors.direct}" target="_blank" rel="noopener noreferrer">Direct Link</a>`);
+
+        const photoHtml = item.photo
+          ? `<img class="item-thumb" src="${item.photo}" alt="${item.title}" />`
+          : "";
+
+        return `
+          <article class="item-card">
+            ${photoHtml}
+            <div class="item-body">
+              <div class="item-top">
+                <span class="badge">${item.category}</span>
+                <span class="meta">Only Download</span>
+              </div>
+              <h3 class="item-title">${item.title}</h3>
+              <p class="item-desc">${item.desc || ""}</p>
+              ${creds.length ? `<div class="creds-box">${creds.join("")}</div>` : ""}
+              <div class="actions">${btns.join("")}</div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    async function loadLiveData() {
+      try {
+        const res = await fetch(`./${DATA_FILE_PATH}?t=${Date.now()}`);
+        if (res.ok) {
+          const json = await res.json();
+          if (Array.isArray(json) && json.length > 0) allItems = json;
+        }
+      } catch (e) {}
+      renderCategoryTabs();
+      updateShortcutsVisibility();
+      renderFeed();
+    }
+
+    categoryBar.addEventListener("click", e => {
+      const btn = e.target.closest(".cat-btn");
+      if (!btn) return;
+      activeCategory = btn.dataset.cat;
+      renderCategoryTabs();
+      updateShortcutsVisibility();
+      renderShortcuts();
+      renderFeed();
     });
 
-    function deleteFile(id) {
-      if (confirm("Are you sure you want to delete this uploaded file?")) {
-        files = files.filter(f => f.id !== id);
-        saveFiles();
-        renderFiles();
-        showToast("File removed.");
-      }
+    searchInput.addEventListener("input", () => {
+      renderShortcuts();
+      renderFeed();
+    });
+
+    const ownerModal = document.getElementById("ownerModal");
+    const openPlusBtn = document.getElementById("openPlusBtn");
+    const closeModalBtn = document.getElementById("closeModalBtn");
+    const pinStep = document.getElementById("pinStep");
+    const panelStep = document.getElementById("panelStep");
+    const ownerPinInput = document.getElementById("ownerPinInput");
+    const unlockBtn = document.getElementById("unlockBtn");
+    const lockBtn = document.getElementById("lockBtn");
+    const publishBtn = document.getElementById("publishBtn");
+    const modalStatus = document.getElementById("modalStatus");
+    const ghTokenInput = document.getElementById("ghTokenInput");
+
+    function showStatus(msg) {
+      modalStatus.textContent = msg;
+      modalStatus.classList.add("show");
     }
 
-    function openDownloadModal(id) {
-      const file = files.find(f => f.id === id);
-      if (!file) return;
+    openPlusBtn.addEventListener("click", () => {
+      ownerModal.classList.add("open");
+      modalStatus.classList.remove("show");
+      const savedToken = localStorage.getItem("sr_gh_token");
+      if (savedToken) ghTokenInput.value = savedToken;
+    });
 
-      document.getElementById("dlModalTitle").textContent = file.title;
-      document.getElementById("dlModalCat").textContent = file.category;
-      document.getElementById("dlModalChip").textContent = file.chipset;
-      document.getElementById("dlModalSize").textContent = file.size;
-      document.getElementById("dlModalMd5").textContent = file.md5;
+    closeModalBtn.addEventListener("click", () => ownerModal.classList.remove("open"));
 
-      const mirrorContainer = document.getElementById("mirrorButtons");
-      const buttons = [];
+    unlockBtn.addEventListener("click", () => {
+      if (ownerPinInput.value.trim() === OWNER_PIN) {
+        pinStep.style.display = "none";
+        panelStep.style.display = "block";
+        modalStatus.classList.remove("show");
+      } else {
+        showStatus("Galat PIN! Sahi PIN (7860) daalein.");
+      }
+    });
 
-      if (file.mirrors.mediafire) {
-        buttons.push(`
-          <a href="${file.mirrors.mediafire}" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-between px-4 py-3 rounded-xl bg-sky-600/20 hover:bg-sky-600/30 border border-sky-500/40 text-sky-300 font-semibold text-sm transition">
-            <span class="flex items-center gap-2.5"><i class="fa-solid fa-fire text-sky-400"></i> Download via MediaFire</span>
-            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-          </a>
-        `);
-      }
-      if (file.mirrors.mega) {
-        buttons.push(`
-          <a href="${file.mirrors.mega}" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-between px-4 py-3 rounded-xl bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-red-300 font-semibold text-sm transition">
-            <span class="flex items-center gap-2.5"><i class="fa-solid fa-cloud text-red-400"></i> Download via Mega.nz</span>
-            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-          </a>
-        `);
-      }
-      if (file.mirrors.gdrive) {
-        buttons.push(`
-          <a href="${file.mirrors.gdrive}" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-between px-4 py-3 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 border border-emerald-500/40 text-emerald-300 font-semibold text-sm transition">
-            <span class="flex items-center gap-2.5"><i class="fa-brands fa-google-drive text-emerald-400"></i> Download via Google Drive</span>
-            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-          </a>
-        `);
-      }
-      if (file.mirrors.direct) {
-        buttons.push(`
-          <a href="${file.mirrors.direct}" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-between px-4 py-3 rounded-xl bg-amber-600/20 hover:bg-amber-600/30 border border-amber-500/40 text-amber-300 font-semibold text-sm transition">
-            <span class="flex items-center gap-2.5"><i class="fa-solid fa-server text-amber-400"></i> Direct High-Speed Server</span>
-            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-          </a>
-        `);
-      }
+    lockBtn.addEventListener("click", () => {
+      panelStep.style.display = "none";
+      pinStep.style.display = "block";
+      ownerPinInput.value = "";
+      modalStatus.classList.remove("show");
+    });
 
-      mirrorContainer.innerHTML = buttons.join("");
-      document.getElementById("downloadModal").classList.remove("hidden");
+    function fileToBase64(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result.split(",")[1]);
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
     }
 
-    function closeDownloadModal() {
-      document.getElementById("downloadModal").classList.add("hidden");
+    async function githubPutFile(token, path, base64Content, commitMsg) {
+      const apiUrl = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${path}`;
+      let sha = null;
+      const checkRes = await fetch(apiUrl, { headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" } });
+      if (checkRes.ok) {
+        const existing = await checkRes.json();
+        sha = existing.sha;
+      }
+      const body = { message: commitMsg, content: base64Content, branch: GITHUB_BRANCH };
+      if (sha) body.sha = sha;
+      const putRes = await fetch(apiUrl, {
+        method: "PUT",
+        headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
+        body: JSON.stringify(body)
+      });
+      if (!putRes.ok) {
+        const errData = await putRes.json().catch(() => ({}));
+        throw new Error(errData.message || "GitHub upload failed");
+      }
+      return putRes.json();
     }
 
-    function copyMd5() {
-      const md5 = document.getElementById("dlModalMd5").textContent;
-      navigator.clipboard.writeText(md5);
-      showToast("MD5 Checksum copied!");
-    }
+    publishBtn.addEventListener("click", async () => {
+      const token = ghTokenInput.value.trim();
+      const folder = document.getElementById("folderInput").value.trim() || "Software PC";
+      const title = document.getElementById("itemTitleInput").value.trim();
+      const desc = document.getElementById("itemDescInput").value.trim();
+      const rarPass = document.getElementById("rarPassInput").value.trim();
+      const userId = document.getElementById("userIdInput").value.trim();
+      const pass = document.getElementById("passInput").value.trim();
+      const photoFileInput = document.getElementById("photoUploadInput");
+      let photoUrl = document.getElementById("photoUrlInput").value.trim();
+      const fileInput = document.getElementById("fileUploadInput");
+      const mf = document.getElementById("mfLinkInput").value.trim();
+      const mega = document.getElementById("megaLinkInput").value.trim();
+      const gdrive = document.getElementById("gdriveLinkInput").value.trim();
+      const direct = document.getElementById("directLinkInput").value.trim();
 
-    renderFiles();
+      if (!token) { showStatus("Pehle GitHub Token daalein."); return; }
+      if (!title) { showStatus("Title zaroor likhein."); return; }
+
+      localStorage.setItem("sr_gh_token", token);
+      publishBtn.disabled = true;
+
+      try {
+        const safeFolder = folder.toLowerCase().replace(/[^a-z0-9_-]+/g, "-");
+
+        if (photoFileInput.files && photoFileInput.files[0]) {
+          const pFile = photoFileInput.files[0];
+          showStatus(`Uploading photo ${pFile.name}...`);
+          const pB64 = await fileToBase64(pFile);
+          const pName = `${Date.now()}-${pFile.name.replace(/[^a-zA-Z0-9._-]+/g, "_")}`;
+          const pPath = `uploads/${safeFolder}/photos/${pName}`;
+          await githubPutFile(token, pPath, pB64, `Upload photo ${pFile.name}`);
+          photoUrl = `https://${GITHUB_OWNER}.github.io/${GITHUB_REPO}/${pPath}`;
+        }
+
+        let uploadedDirectUrl = direct;
+        if (fileInput.files && fileInput.files[0]) {
+          const file = fileInput.files[0];
+          showStatus(`Uploading ${file.name}...`);
+          const b64 = await fileToBase64(file);
+          const safeFileName = `${Date.now()}-${file.name.replace(/[^a-zA-Z0-9._-]+/g, "_")}`;
+          const repoFilePath = `uploads/${safeFolder}/${safeFileName}`;
+          await githubPutFile(token, repoFilePath, b64, `Upload ${file.name} to ${safeFolder}`);
+          uploadedDirectUrl = `https://${GITHUB_OWNER}.github.io/${GITHUB_REPO}/${repoFilePath}`;
+        }
+
+        const newEntry = {
+          title,
+          category: folder,
+          photo: photoUrl || "",
+          desc: desc || "",
+          rarPass: rarPass || "",
+          userId: userId || "",
+          pass: pass || "",
+          downloadUrl: uploadedDirectUrl || mf || mega || gdrive || "#",
+          mirrors: { mf: mf || "", mega: mega || "", gdrive: gdrive || "", direct: uploadedDirectUrl || "" }
+        };
+
+        allItems.unshift(newEntry);
+        showStatus("Publishing to live site...");
+        const jsonBase64 = btoa(unescape(encodeURIComponent(JSON.stringify(allItems, null, 2))));
+        await githubPutFile(token, DATA_FILE_PATH, jsonBase64, `Publish ${title} in ${folder}`);
+
+        renderCategoryTabs();
+        updateShortcutsVisibility();
+        renderFeed();
+
+        document.getElementById("itemTitleInput").value = "";
+        document.getElementById("itemDescInput").value = "";
+        document.getElementById("rarPassInput").value = "";
+        document.getElementById("userIdInput").value = "";
+        document.getElementById("passInput").value = "";
+        photoFileInput.value = "";
+        document.getElementById("photoUrlInput").value = "";
+        fileInput.value = "";
+        document.getElementById("mfLinkInput").value = "";
+        document.getElementById("megaLinkInput").value = "";
+        document.getElementById("gdriveLinkInput").value = "";
+        document.getElementById("directLinkInput").value = "";
+
+        showStatus("Done! Public ke liye live publish ho gaya.");
+      } catch (err) {
+        showStatus("Error: " + err.message);
+      } finally {
+        publishBtn.disabled = false;
+      }
+    });
+
+    renderCategoryTabs();
+    updateShortcutsVisibility();
+    renderShortcuts();
+    renderFeed();
+    loadLiveData();
   </script>
 </body>
 </html>
