@@ -14,5 +14,37 @@
       "gdrive": "",
       "direct": "https://mtkusballdriver.com/download/mtk-usb-v1-0-8/"
     }
+  },
+  {
+    "title": "SPD (Spreadtrum / Unisoc) USB Driver",
+    "category": "Driver",
+    "photo": "",
+    "desc": "Windows 10/11 USB driver for Spreadtrum & Unisoc devices",
+    "rarPass": "",
+    "userId": "",
+    "pass": "",
+    "downloadUrl": "https://spdusbdriver.com/download/spd-usb-driver-r4-20-4201/",
+    "mirrors": {
+      "mf": "",
+      "mega": "",
+      "gdrive": "",
+      "direct": "https://spdusbdriver.com/download/spd-usb-driver-r4-20-4201/"
+    }
+  },
+  {
+    "title": "Qualcomm HS-USB QDLoader 9008 Driver",
+    "category": "Driver",
+    "photo": "",
+    "desc": "Windows 10/11 9008 EDL mode USB driver for Qualcomm devices",
+    "rarPass": "",
+    "userId": "",
+    "pass": "",
+    "downloadUrl": "https://qdloader9008.com/download/qualcomm-usb-driver-v1-0-10061-1/",
+    "mirrors": {
+      "mf": "",
+      "mega": "",
+      "gdrive": "",
+      "direct": "https://qdloader9008.com/download/qualcomm-usb-driver-v1-0-10061-1/"
+    }
   }
 ]
