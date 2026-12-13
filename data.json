@@ -3,16 +3,16 @@
     "title": "MTK USB Driver v1.0.8",
     "category": "Driver",
     "photo": "",
-    "desc": "Windows 10/11 USB driver for MediaTek devices.",
+    "desc": "Windows 10/11 USB driver for MediaTek devices",
     "rarPass": "",
     "userId": "",
     "pass": "",
-    "downloadUrl": "https://www.mediafire.com/your-link",
+    "downloadUrl": "https://mtkusballdriver.com/download/mtk-usb-v1-0-8/",
     "mirrors": {
-      "mf": "https://www.mediafire.com/your-link",
+      "mf": "",
       "mega": "",
       "gdrive": "",
-      "direct": ""
+      "direct": "https://mtkusballdriver.com/download/mtk-usb-v1-0-8/"
     }
   }
 ]
