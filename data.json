@@ -16,19 +16,35 @@
     }
   },
   {
-    "title": "Qualcomm HS-USB QDLoader 9008 Driver",
+    "title": "SPD Driver R4.24.2705 - Spreadtrum Driver",
     "category": "Driver",
     "photo": "",
-    "desc": "Windows 10/11 9008 EDL mode USB driver for Qualcomm devices",
+    "desc": "Windows 10/11 USB driver for Spreadtrum & Unisoc devices",
     "rarPass": "",
     "userId": "",
     "pass": "",
-    "downloadUrl": "https://qdloader9008.com/download/qualcomm-usb-driver-v1-0-10061-1/",
+    "downloadUrl": "https://share.google/BZ7pKjCC0Z4gqxRYz",
     "mirrors": {
       "mf": "",
       "mega": "",
       "gdrive": "",
-      "direct": "https://qdloader9008.com/download/qualcomm-usb-driver-v1-0-10061-1/"
+      "direct": "https://share.google/BZ7pKjCC0Z4gqxRYz"
+    }
+  },
+  {
+    "title": "QcomMtk_Driver_Setup_4.0.1.6_by_gsmofficial.com",
+    "category": "Driver",
+    "photo": "",
+    "desc": "Windows 10/11 Qualcomm & MediaTek USB driver setup",
+    "rarPass": "",
+    "userId": "",
+    "pass": "",
+    "downloadUrl": "https://share.google/8IAgid7fktjlwcAdD",
+    "mirrors": {
+      "mf": "",
+      "mega": "",
+      "gdrive": "",
+      "direct": "https://share.google/8IAgid7fktjlwcAdD"
     }
   }
 ]
