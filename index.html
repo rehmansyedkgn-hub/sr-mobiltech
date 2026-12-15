@@ -3,759 +3,729 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SR MobilTech (SRMobileTech) • APK Bypass, Software PC, Unlock Tools Free & Driver</title>
-  <meta name="description" content="SR MobilTech (SRMobileTech) official portal for Direct Open FRP Bypass shortcuts, Software PC, Unlock Tools Free, USB Drivers, RAR passwords, and instant download links." />
-  <meta name="keywords" content="SR MobilTech, SRMobileTech, sr mobiltech, srmobiletech, FRP bypass, Direct Open shortcuts, Software PC, Unlock Tools Free, GSM tools, USB drivers" />
-  <meta property="og:title" content="SR MobilTech • APK Bypass, Software PC, Unlock Tools Free & Driver" />
-  <meta property="og:description" content="Direct Open FRP shortcuts, Software PC, Unlock Tools Free, and Drivers with instant download links." />
-  <meta property="og:type" content="website" />
+  <title>SRMOBILETECH - Mobile Repair & FRP Unlock</title>
+  <link rel="icon" type="image/png" href="logo.png" />
   <style>
-    :root {
-      --bg-main: #060b14;
-      --bg-card: #0e1726;
-      --bg-soft: #132035;
-      --border: #1e314f;
-      --text-main: #eef4ff;
-      --text-muted: #93a7c4;
-      --accent: #2589ff;
-      --accent-2: #00c2ff;
-      --mf: #0070f3;
-      --mega: #d9272e;
-      --gdrive: #0f9d58;
-      --direct: #0ea5e9;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Arial, sans-serif; }
+    body { background: #ffffff; color: #222222; }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Arial, sans-serif; }
-    html { scroll-behavior: smooth; }
-    body {
-      background: radial-gradient(circle at top, #0d1d36 0%, var(--bg-main) 55%);
-      color: var(--text-main);
-      line-height: 1.5;
-      min-height: 100vh;
-    }
-    .container { max-width: 1120px; margin: 0 auto; padding: 16px; }
-
-    /* Header */
+    /* Yellow Sticky Header */
     .topbar {
-      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
-      background: rgba(14, 23, 38, 0.94); border: 1px solid var(--border); border-radius: 14px;
-      padding: 14px 18px; margin-bottom: 14px;
+      background: #f5e614;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 14px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.08);
     }
-    .brand { display: flex; align-items: center; gap: 12px; }
-    .logo-badge {
-      width: 44px; height: 44px; border-radius: 12px;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      display: flex; align-items: center; justify-content: center;
-      font-weight: 800; font-size: 18px; color: #fff; flex-shrink: 0;
+    .icon-btn {
+      background: none;
+      border: none;
+      font-size: 28px;
+      font-weight: 700;
+      color: #ffffff;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.25);
+      cursor: pointer;
+      padding: 4px 8px;
+      line-height: 1;
     }
-    .brand-title { font-size: 20px; font-weight: 700; color: #fff; }
-    .brand-sub { font-size: 11px; letter-spacing: 0.9px; color: var(--accent-2); text-transform: uppercase; font-weight: 600; }
-    .mode-pill {
-      background: rgba(22, 163, 74, 0.14); border: 1px solid rgba(34, 197, 94, 0.4);
-      color: #86efac; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 600;
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .logo-wrap img {
+      height: 56px;
+      max-width: 230px;
+      object-fit: contain;
+      display: block;
     }
 
-    /* Hero & Search */
-    .hero {
-      background: linear-gradient(135deg, rgba(19, 32, 53, 0.95), rgba(10, 18, 32, 0.95));
-      border: 1px solid var(--border); border-radius: 14px; padding: 18px; margin-bottom: 14px;
+    /* Search Bar Dropdown */
+    .search-bar {
+      display: none;
+      background: #fffde7;
+      padding: 10px 14px;
+      border-bottom: 2px solid #00a878;
     }
-    .hero p { color: var(--text-muted); font-size: 14px; margin-bottom: 14px; }
-    .search-box {
-      width: 100%; background: var(--bg-main); border: 1px solid var(--border);
-      color: var(--text-main); padding: 12px 14px; border-radius: 10px; font-size: 14px; outline: none;
+    .search-bar.open { display: block; }
+    .search-bar input {
+      width: 100%;
+      padding: 10px 12px;
+      font-size: 15px;
+      border: 1.5px solid #00a878;
+      border-radius: 6px;
+      outline: none;
     }
-    .search-box:focus { border-color: var(--accent-2); }
 
-    /* Main Tabs */
-    .cat-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
-    .cat-btn {
-      background: var(--bg-card); border: 1px solid var(--border); color: var(--text-main);
-      padding: 9px 14px; border-radius: 9px; font-size: 13px; font-weight: 700; cursor: pointer;
+    /* Full-Screen Dark Overlay Menu */
+    .menu-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 18, 22, 0.82);
+      backdrop-filter: blur(2px);
+      z-index: 1200;
+      padding: 14px 22px;
     }
-    .cat-btn:hover, .cat-btn.active { background: var(--accent); border-color: var(--accent-2); color: #fff; }
-
-    /* Section Headings */
-    .section-head {
-      display: flex; align-items: center; justify-content: space-between;
-      margin: 18px 0 10px; gap: 10px; flex-wrap: wrap;
+    .menu-overlay.open { display: block; }
+    .menu-top {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      margin-bottom: 10px;
     }
-    .section-title { font-size: 16px; font-weight: 700; color: #fff; }
-    .section-note { font-size: 12px; color: var(--text-muted); }
+    .close-menu {
+      background: none;
+      border: none;
+      color: #ffffff;
+      font-size: 36px;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .menu-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      margin-top: 8px;
+    }
+    .menu-list li {
+      font-size: 21px;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: 0.4px;
+      cursor: pointer;
+      text-transform: uppercase;
+    }
+    .menu-list li.active { color: #29b6f6; }
 
-    /* Direct Open Shortcuts Grid */
-    .shortcuts-grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
-      gap: 10px; margin-bottom: 18px;
+    /* Main Container */
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 14px 14px 36px;
+    }
+
+    /* Green Top Banner with Zig-Zag Bottom */
+    .banner-wrap { margin-bottom: 18px; text-align: center; }
+    .green-banner {
+      background: linear-gradient(180deg, #00b884 0%, #009c70 100%);
+      color: #081f17;
+      font-weight: 800;
+      font-size: 15.5px;
+      line-height: 1.35;
+      text-align: center;
+      padding: 13px 12px;
+      border-radius: 10px;
+      text-transform: uppercase;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+    .zigzag {
+      height: 8px;
+      width: 110px;
+      margin: -2px auto 0;
+      background: linear-gradient(135deg, transparent 33.33%, #009c70 33.33%, #009c70 66.66%, transparent 66.66%),
+                  linear-gradient(225deg, transparent 33.33%, #009c70 33.33%, #009c70 66.66%, transparent 66.66%);
+      background-size: 14px 8px;
+    }
+
+    /* FRP APK Section Headings & Lists */
+    .frp-section-title {
+      background: linear-gradient(180deg, #00b884 0%, #009c70 100%);
+      color: #061c14;
+      font-size: 16px;
+      font-weight: 800;
+      padding: 10px 14px;
+      border-radius: 8px;
+      margin: 18px 0 12px;
+      text-transform: uppercase;
+    }
+    .frp-sub-heading {
+      font-size: 16px;
+      font-weight: 800;
+      color: #111827;
+      background: #fef08a;
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 5px;
+      margin: 14px 0 10px;
+    }
+    .shortcut-grid {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+    @media (min-width: 520px) {
+      .shortcut-grid { grid-template-columns: repeat(2, 1fr); }
     }
     .shortcut-card {
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px;
-      padding: 10px 12px; text-decoration: none; color: var(--text-main); font-size: 13px; font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #ffffff;
+      border: 1.5px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 9px 12px;
+      text-decoration: none;
+      color: #111827;
+      font-weight: 700;
+      font-size: 14.5px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+      transition: border-color 0.15s, background 0.15s;
     }
-    .shortcut-card:hover { border-color: var(--accent-2); background: var(--bg-soft); }
-    .shortcut-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
-    .app-logo {
-      width: 30px; height: 30px; border-radius: 8px; display: inline-flex;
-      align-items: center; justify-content: center; font-size: 12px; font-weight: 800; color: #fff; flex-shrink: 0;
+    .shortcut-card:active, .shortcut-card:hover {
+      border-color: #009c70;
+      background: #f0fdf4;
     }
-    .shortcut-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .shortcut-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+      font-weight: 900;
+      font-size: 15px;
+      color: #fff;
+    }
+    .shortcut-icon svg {
+      width: 24px;
+      height: 24px;
+    }
+    .shortcut-label {
+      flex: 1;
+      line-height: 1.25;
+    }
     .shortcut-tag {
-      font-size: 10px; color: var(--accent-2); background: rgba(0, 194, 255, 0.12);
-      padding: 2px 7px; border-radius: 6px; white-space: nowrap; font-weight: 700;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #009c70;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      padding: 3px 7px;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+    .apk-tag {
+      color: #0284c7;
+      background: #e0f2fe;
+      border-color: #bae6fd;
+    }
+    .warn-note {
+      display: block;
+      font-size: 11.5px;
+      color: #dc2626;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    .divider-line {
+      border: none;
+      border-top: 2px dashed #cbd5e1;
+      margin: 18px 0;
     }
 
-    /* Feed Cards with Photo & Credentials */
-    .feed-list { display: flex; flex-direction: column; gap: 12px; }
-    .item-card {
-      background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px;
-      padding: 16px; display: flex; gap: 14px; align-items: flex-start;
+    /* Featured Big Post Card */
+    .featured-card { background: #ffffff; margin-bottom: 22px; cursor: pointer; }
+    .featured-img-wrap {
+      position: relative;
+      width: 100%;
+      border-radius: 4px;
+      overflow: hidden;
+      background: #111;
+      margin-bottom: 12px;
     }
-    .item-thumb {
-      width: 92px; height: 92px; border-radius: 10px; object-fit: cover;
-      border: 1px solid var(--border); background: var(--bg-soft); flex-shrink: 0;
+    .featured-img-wrap img { width: 100%; max-height: 340px; object-fit: cover; display: block; }
+    .cat-badge {
+      position: absolute;
+      bottom: 8px;
+      left: 8px;
+      background: #111111;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 8px;
+      text-transform: uppercase;
     }
-    .item-body { flex: 1; min-width: 0; }
-    .item-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 6px; }
-    .badge {
-      font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px;
-      background: rgba(37, 137, 255, 0.16); color: #7cc0ff; border: 1px solid rgba(37, 137, 255, 0.35);
+    .green-title-box {
+      background: linear-gradient(180deg, #00b884 0%, #009c70 100%);
+      color: #061c14;
+      font-size: 20px;
+      font-weight: 800;
+      padding: 13px 15px;
+      border-radius: 10px;
+      line-height: 1.3;
+      margin-bottom: 10px;
     }
-    .meta { font-size: 12px; color: var(--text-muted); }
-    .item-title { font-size: 16px; font-weight: 700; color: #fff; margin-bottom: 5px; }
-    .item-desc { font-size: 13px; color: var(--text-muted); margin-bottom: 10px; }
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: #666666;
+      margin-bottom: 10px;
+    }
+    .comment-badge {
+      background: #111111;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 2px;
+    }
+    .excerpt { font-size: 15px; color: #4a4a4a; line-height: 1.55; }
 
-    .creds-box { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
-    .cred-chip {
-      background: var(--bg-soft); border: 1px solid var(--border); border-radius: 8px;
-      padding: 5px 10px; font-size: 12px; color: #dce9ff; display: inline-flex; align-items: center; gap: 6px;
+    /* Compact Horizontal Cards */
+    .compact-card {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 16px;
+      cursor: pointer;
+      align-items: flex-start;
+      padding-top: 12px;
+      border-top: 1px solid #eeeeee;
     }
-    .copy-mini {
-      background: rgba(37, 137, 255, 0.22); color: #93c5fd; border: 1px solid rgba(37, 137, 255, 0.45);
-      border-radius: 5px; padding: 1px 6px; font-size: 10px; font-weight: 700; cursor: pointer;
+    .compact-card img {
+      width: 118px;
+      height: 88px;
+      object-fit: cover;
+      border-radius: 4px;
+      flex-shrink: 0;
+      background: #111;
     }
+    .compact-info { flex: 1; }
+    .compact-title-box {
+      background: linear-gradient(180deg, #00b884 0%, #009c70 100%);
+      color: #061c14;
+      font-size: 14.5px;
+      font-weight: 800;
+      padding: 9px 11px;
+      border-radius: 8px;
+      line-height: 1.3;
+      margin-bottom: 6px;
+    }
+    .compact-date { font-size: 12.5px; color: #666666; }
 
-    .actions { display: flex; flex-wrap: wrap; gap: 8px; }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; padding: 8px 13px;
-      border-radius: 8px; font-size: 12px; font-weight: 700; text-decoration: none;
-      color: #fff; border: none; cursor: pointer;
+    /* Full Article Detail View */
+    .article-view { display: none; background: #ffffff; }
+    .back-btn {
+      background: #111111;
+      color: #ffffff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 5px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-bottom: 14px;
     }
-    .btn-mf { background: var(--mf); }
-    .btn-mega { background: var(--mega); }
-    .btn-gdrive { background: var(--gdrive); }
-    .btn-direct { background: var(--direct); color: #04121f; }
-    .btn-dl { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #04121f; }
-    .btn-del { background: rgba(239, 68, 68, 0.18); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.4); }
-
-    /* Footer & + Button */
-    .footer {
-      margin-top: 24px; padding: 16px; display: flex; align-items: center;
-      justify-content: space-between; gap: 10px; font-size: 12px; color: var(--text-muted);
-      border-top: 1px solid var(--border);
+    .article-title {
+      font-size: 23px;
+      font-weight: 700;
+      color: #1f2937;
+      border-left: 4px solid #009c70;
+      padding-left: 12px;
+      margin-bottom: 10px;
+      line-height: 1.32;
     }
-    .owner-plus-btn {
-      width: 28px; height: 28px; border-radius: 8px; background: var(--bg-card);
-      border: 1px solid var(--border); color: var(--text-muted); font-size: 16px;
-      font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+    .article-author { font-size: 13.5px; color: #6b7280; margin-bottom: 14px; }
+    .article-img { width: 100%; border-radius: 6px; margin: 14px 0; border: 1px solid #e5e7eb; }
+    .sec-heading {
+      display: inline-block;
+      background: #fff3b0;
+      color: #111;
+      padding: 3px 8px;
+      font-size: 17px;
+      font-weight: 800;
+      margin: 16px 0 8px;
+      border-radius: 3px;
     }
-    .owner-plus-btn:hover { border-color: var(--accent-2); color: #fff; }
-
-    /* Admin Modal */
-    .modal-backdrop {
-      position: fixed; inset: 0; background: rgba(2, 6, 14, 0.85); display: none;
-      align-items: center; justify-content: center; padding: 16px; z-index: 999; overflow-y: auto;
+    .article-list { padding-left: 20px; line-height: 1.7; font-size: 15px; color: #222; }
+    .cred-box {
+      background: #f3faf7;
+      border: 1.5px dashed #009c70;
+      padding: 13px;
+      border-radius: 8px;
+      margin: 18px 0;
+      font-size: 15px;
+      line-height: 1.75;
     }
-    .modal-backdrop.open { display: flex; }
-    .modal-box {
-      width: 100%; max-width: 600px; background: var(--bg-card); border: 1px solid var(--border);
-      border-radius: 14px; padding: 18px; max-height: 92vh; overflow-y: auto;
-    }
-    .modal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
-    .modal-head h3 { font-size: 17px; color: #fff; }
-    .close-btn { background: transparent; border: none; color: var(--text-muted); font-size: 20px; cursor: pointer; }
-    .field { margin-bottom: 10px; }
-    .field label { display: block; font-size: 12px; font-weight: 600; color: var(--text-muted); margin-bottom: 4px; }
-    .field input, .field select {
-      width: 100%; background: var(--bg-main); border: 1px solid var(--border);
-      color: var(--text-main); padding: 9px 11px; border-radius: 8px; font-size: 13px; outline: none;
-    }
-    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
-    .status-msg {
-      margin-top: 10px; font-size: 12px; padding: 9px 11px; border-radius: 8px;
-      background: var(--bg-soft); color: #93c5fd; display: none;
-    }
-    .status-msg.show { display: block; }
-
-    @media (max-width: 640px) {
-      .item-card { flex-direction: column; }
-      .item-thumb { width: 100%; height: 150px; }
-      .grid-2, .grid-3 { grid-template-columns: 1fr; }
+    .download-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: linear-gradient(180deg, #00b884 0%, #008f66 100%);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 800;
+      padding: 14px;
+      border-radius: 8px;
+      margin-top: 12px;
+      box-shadow: 0 3px 8px rgba(0,156,112,0.28);
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header class="topbar">
-      <div class="brand">
-        <div class="logo-badge">SR</div>
-        <div>
-          <div class="brand-title">SR MobilTech</div>
-          <div class="brand-sub">SRMobileTech • APK Bypass • Software PC • Unlock Tools Free • Driver</div>
-        </div>
-      </div>
-      <div class="mode-pill">Only Download • Instant Access</div>
-    </header>
 
-    <section class="hero">
-      <p>SR MobilTech (SRMobileTech) — Direct Open FRP shortcuts, Software PC, Unlock Tools Free, and Drivers with instant download links.</p>
-      <input type="text" id="searchInput" class="search-box" placeholder="Search SR MobilTech, APK Bypass, Software PC, Unlock Tools Free, Driver, EasyShare, ShareMe..." />
-    </section>
-
-    <div class="cat-bar" id="categoryBar"></div>
-
-    <div id="shortcutsSection">
-      <div class="section-head">
-        <h2 class="section-title">APK Bypass • Direct Open Shortcuts</h2>
-        <span class="section-note">Tap to open app / setting</span>
-      </div>
-      <div class="shortcuts-grid" id="shortcutsGrid"></div>
+  <!-- Yellow Header -->
+  <header class="topbar">
+    <button class="icon-btn" onclick="toggleMenu()" aria-label="Menu">&#9776;</button>
+    <div class="logo-wrap" onclick="selectCategory('ALL', document.querySelector('#menuList li'))">
+      <img src="logo.png" alt="SRMOBILETECH" />
     </div>
+    <button class="icon-btn" onclick="toggleSearch()" aria-label="Search">&#128269;</button>
+  </header>
 
-    <div class="section-head">
-      <h2 class="section-title" id="feedHeading">Downloads & Tools</h2>
-      <span class="section-note" id="resultCount">Showing items</span>
-    </div>
-    <div class="feed-list" id="feedList"></div>
-
-    <footer class="footer">
-      <span>SR MobilTech (SRMobileTech) • Only Download Portal</span>
-      <button class="owner-plus-btn" id="openPlusBtn" title="Owner Upload Panel">+</button>
-    </footer>
+  <!-- Search Input -->
+  <div class="search-bar" id="searchBar">
+    <input type="text" id="searchInput" placeholder="Search tools, FRP shortcuts, APKs, drivers..." oninput="handleSearch()" />
   </div>
 
-  <div class="modal-backdrop" id="ownerModal">
-    <div class="modal-box">
-      <div class="modal-head">
-        <h3>SR MobilTech • Owner Upload Panel</h3>
-        <button class="close-btn" id="closeModalBtn">&times;</button>
-      </div>
-
-      <div id="pinStep">
-        <div class="field">
-          <label for="ownerPinInput">Enter Owner PIN</label>
-          <input type="password" id="ownerPinInput" placeholder="Enter PIN (7860)" />
-        </div>
-        <button class="btn btn-dl" id="unlockBtn" style="width:100%;">Unlock Panel</button>
-      </div>
-
-      <div id="panelStep" style="display:none;">
-        <div class="grid-2">
-          <div class="field">
-            <label for="ghTokenInput">GitHub Token (Saved in Browser)</label>
-            <input type="password" id="ghTokenInput" placeholder="ghp_xxxxxxxxxxxx" />
-          </div>
-          <div class="field">
-            <label for="folderInput">Section / Category</label>
-            <input type="text" id="folderInput" list="sectionList" placeholder="e.g. Software PC, Unlock Tools Free, Driver" />
-            <datalist id="sectionList">
-              <option value="Software PC"></option>
-              <option value="Unlock Tools Free"></option>
-              <option value="Driver"></option>
-              <option value="APK Bypass"></option>
-            </datalist>
-          </div>
-        </div>
-
-        <div class="field">
-          <label for="itemTitleInput">Tool / Software / Driver Title</label>
-          <input type="text" id="itemTitleInput" placeholder="e.g. UnlockTool / MTK Bypass / Qualcomm 9008 Driver" />
-        </div>
-
-        <div class="field">
-          <label for="itemDescInput">Short Details / Note</label>
-          <input type="text" id="itemDescInput" placeholder="Version, supported OS/models, or usage note" />
-        </div>
-
-        <div class="grid-3">
-          <div class="field">
-            <label for="rarPassInput">RAR / Zip Password</label>
-            <input type="text" id="rarPassInput" placeholder="e.g. sr-mobiltech" />
-          </div>
-          <div class="field">
-            <label for="userIdInput">User ID / Login ID</label>
-            <input type="text" id="userIdInput" placeholder="e.g. demo_user" />
-          </div>
-          <div class="field">
-            <label for="passInput">Tool Password</label>
-            <input type="text" id="passInput" placeholder="e.g. 123456" />
-          </div>
-        </div>
-
-        <div class="grid-2">
-          <div class="field">
-            <label for="photoUploadInput">Tool Photo Upload (Optional)</label>
-            <input type="file" id="photoUploadInput" accept="image/*" />
-          </div>
-          <div class="field">
-            <label for="photoUrlInput">Or Photo Image Link (Optional)</label>
-            <input type="url" id="photoUrlInput" placeholder="https://..." />
-          </div>
-        </div>
-
-        <div class="field">
-          <label for="fileUploadInput">Upload File Directly to GitHub (Optional)</label>
-          <input type="file" id="fileUploadInput" />
-        </div>
-
-        <div class="grid-2">
-          <div class="field">
-            <label for="mfLinkInput">MediaFire Download Link</label>
-            <input type="url" id="mfLinkInput" placeholder="https://www.mediafire.com/..." />
-          </div>
-          <div class="field">
-            <label for="megaLinkInput">Mega.nz Download Link</label>
-            <input type="url" id="megaLinkInput" placeholder="https://mega.nz/..." />
-          </div>
-        </div>
-
-        <div class="grid-2">
-          <div class="field">
-            <label for="gdriveLinkInput">Google Drive Link</label>
-            <input type="url" id="gdriveLinkInput" placeholder="https://drive.google.com/..." />
-          </div>
-          <div class="field">
-            <label for="directLinkInput">Direct Download Link</label>
-            <input type="url" id="directLinkInput" placeholder="https://..." />
-          </div>
-        </div>
-
-        <div class="actions" style="margin-top:8px;">
-          <button class="btn btn-dl" id="publishBtn" style="flex:1;">Publish for Public</button>
-          <button class="btn btn-del" id="lockBtn">Lock</button>
-        </div>
-      </div>
-
-      <div class="status-msg" id="modalStatus"></div>
+  <!-- Slide/Overlay Menu -->
+  <div class="menu-overlay" id="menuOverlay" onclick="closeMenuOutside(event)">
+    <div class="menu-top">
+      <button class="close-menu" onclick="toggleMenu()">&times;</button>
     </div>
+    <ul class="menu-list" id="menuList">
+      <li class="active" onclick="selectCategory('ALL', this, true)">HOME</li>
+      <li onclick="selectCategory('FREE TOOL', this, true)">FREE TOOL</li>
+      <li onclick="selectCategory('CRACK TOOL', this, true)">CRACK TOOL</li>
+      <li onclick="selectCategory('FRP APK', this, true)">FRP APK</li>
+      <li onclick="selectCategory('DRIVER', this, true)">DRIVER</li>
+      <li onclick="selectCategory('HARDWARE', this, true)">HARDWARE</li>
+      <li onclick="selectCategory('SOFTWARE', this, true)">SOFTWARE</li>
+    </ul>
   </div>
+
+  <!-- Main Content -->
+  <main class="container">
+    <div id="homeView">
+      <div class="banner-wrap">
+        <div class="green-banner">
+          ALL FREE TOOL UPDATE - FRP UNLOCK TOOL - CRACK TOOL - FLASH TOOL - SAMSUNG FRP TOOL
+        </div>
+        <div class="zigzag"></div>
+      </div>
+
+      <!-- FRP Bypass Shortcuts & APKs Section -->
+      <div id="frpShortcutsSection" style="display:none;"></div>
+
+      <div id="postsContainer">Loading tools...</div>
+    </div>
+
+    <!-- Tool Article View -->
+    <div class="article-view" id="articleView">
+      <button class="back-btn" onclick="showHome()">&larr; Back to Home</button>
+      <div id="articleContent"></div>
+    </div>
+  </main>
 
   <script>
-    const GITHUB_OWNER = "rehmansyedkgn-hub";
-    const GITHUB_REPO = "sr-mobiltech";
-    const GITHUB_BRANCH = "main";
-    const DATA_FILE_PATH = "data.json";
-    const OWNER_PIN = "7860";
+    let allTools = [];
+    let currentCategory = 'ALL';
 
-    const MAIN_SECTIONS = [
-      "All Items",
-      "APK Bypass",
-      "Software PC",
-      "Unlock Tools Free",
-      "Driver"
-    ];
+    const ICONS = {
+      settings: `<svg viewBox="0 0 24 24" fill="#fff"><path d="M19.14 12.94c.04-.3.06-.61.06-.94s-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.49.49 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.48.48 0 0 0-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.49.49 0 0 0-.59.22L2.74 8.87a.48.48 0 0 0 .12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32a.49.49 0 0 0-.12-.61l-2.01-1.58zM12 15.6A3.6 3.6 0 1 1 12 8.4a3.6 3.6 0 0 1 0 7.2z"/></svg>`,
+      usb: `<svg viewBox="0 0 24 24" fill="#fff"><path d="M15 7v4h1v2h-3V5h2l-3-4-3 4h2v8H8v-2.07c.7-.37 1.2-1.08 1.2-1.93 0-1.21-.99-2.2-2.2-2.2-1.21 0-2.2.99-2.2 2.2 0 .85.5 1.56 1.2 1.93V13c0 1.11.89 2 2 2h3v3.05c-.71.37-1.2 1.1-1.2 1.95a2.2 2.2 0 0 0 4.4 0c0-.85-.49-1.58-1.2-1.95V15h3c1.11 0 2-.89 2-2v-2h1V7h-4z"/></svg>`,
+      phone: `<svg viewBox="0 0 24 24" fill="#fff"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>`,
+      google: `<svg viewBox="0 0 24 24"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5c-.3 1.5-1.1 2.8-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-3l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1C3.3 21.3 7.4 24 12 24z"/><path fill="#FBBC05" d="M5.3 14.2c-.2-.7-.4-1.4-.4-2.2s.2-1.5.4-2.2V6.7H1.3C.5 8.3 0 10.1 0 12s.5 3.7 1.3 5.3l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4C18 1.2 15.2 0 12 0 7.4 0 3.3 2.7 1.3 6.7l4 3.1c.9-2.9 3.6-5 6.7-5z"/></svg>`,
+      assistant: `<svg viewBox="0 0 24 24"><circle cx="7" cy="9" r="4.5" fill="#4285F4"/><circle cx="15" cy="7" r="2.2" fill="#EA4335"/><circle cx="15" cy="13" r="2.8" fill="#FBBC05"/><circle cx="20" cy="10" r="1.4" fill="#34A853"/></svg>`,
+      lock: `<svg viewBox="0 0 24 24" fill="#fff"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>`,
+      folder: `<svg viewBox="0 0 24 24" fill="#fff"><path d="M10 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>`,
+      store: `<svg viewBox="0 0 24 24" fill="#fff"><path d="M18 6h-2c0-2.21-1.79-4-4-4S8 3.79 8 6H6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6-2c1.1 0 2 .9 2 2h-4c0-1.1.9-2 2-2zm0 11c-2.76 0-5-2.24-5-5h2c0 1.66 1.34 3 3 3s3-1.34 3-3h2c0 2.76-2.24 5-5 5z"/></svg>`,
+      youtube: `<svg viewBox="0 0 24 24" fill="#fff"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>`,
+      chrome: `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#4285F4"/><path fill="#EA4335" d="M12 2a10 10 0 0 1 8.66 5H12a5 5 0 0 0-4.33 2.5L4.34 3.7A9.96 9.96 0 0 1 12 2z"/><path fill="#34A853" d="M12 22a10 10 0 0 1-8.66-15l4.33 7.5A5 5 0 0 0 12 17l-3.33 4.3A9.96 9.96 0 0 0 12 22z"/><path fill="#FBBC05" d="M20.66 7A10 10 0 0 1 12 22l3.33-4.3A5 5 0 0 0 16.33 9.5L12 7h8.66z"/><circle cx="12" cy="12" r="4" fill="#fff"/><circle cx="12" cy="12" r="3" fill="#4285F4"/></svg>`,
+      maps: `<svg viewBox="0 0 24 24" fill="#16a34a"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>`,
+      gmail: `<svg viewBox="0 0 24 24"><path fill="#EA4335" d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4.2-8 5-8-5V6l8 5 8-5v2.2z"/></svg>`,
+      access: `<svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm9 7h-6v13h-2v-6h-2v6H9V9H3V7h18v2z"/></svg>`,
+      shield: `<svg viewBox="0 0 24 24" fill="#fff"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>`,
+      clone: `<svg viewBox="0 0 24 24" fill="#fff"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>`,
+      calc: `<svg viewBox="0 0 24 24" fill="#fff"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM8 8h2v2H8V8zm0 4h2v2H8v-2zm0 4h2v2H8v-2zm6 2h-2v-6h2v6zm2-8h-4V8h4v2z"/></svg>`,
+      android: `<svg viewBox="0 0 24 24" fill="#fff"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67c-.19-.28-.54-.37-.83-.22-.3.16-.42.54-.26.85l1.84 3.18C4.08 10.75 2.5 13.06 2.5 15.75h19c0-2.69-1.58-5-3.9-6.27zM8.5 13.25a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm7 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg>`
+    };
 
     const directShortcuts = [
-      { title: "Open Settings", tag: "Settings", logoText: "⚙", logoBg: "linear-gradient(135deg,#2563eb,#06b6d4)", url: "intent:#Intent;action=android.settings.SETTINGS;end" },
-      { title: "Open YouTube", tag: "YouTube", logoText: "▶", logoBg: "linear-gradient(135deg,#dc2626,#ef4444)", url: "vnd.youtube://www.youtube.com/" },
-      { title: "Open Google Search", tag: "Google", logoText: "G", logoBg: "linear-gradient(135deg,#2563eb,#ef4444)", url: "googleapp://search" },
-      { title: "Open Google Assistant", tag: "Assistant", logoText: "GA", logoBg: "linear-gradient(135deg,#2563eb,#eab308)", url: "intent:#Intent;action=android.intent.action.VOICE_COMMAND;end" },
-      { title: "Open Google Maps", tag: "Maps", logoText: "📍", logoBg: "linear-gradient(135deg,#16a34a,#2563eb)", url: "geo:0,0?q=" },
-      { title: "Open Phone-Dialer", tag: "Dialer", logoText: "📞", logoBg: "linear-gradient(135deg,#059669,#10b981)", url: "tel:*#0*#" },
-      { title: "SET Screen Lock", tag: "Lock / PIN", logoText: "🔒", logoBg: "linear-gradient(135deg,#ea580c,#f59e0b)", url: "intent://com.google.android.gms/#Intent;scheme=promote_smartlock_scheme;end" },
-      { title: "Open Galaxy Store", tag: "Samsung", logoText: "🛍", logoBg: "linear-gradient(135deg,#7c3aed,#ec4899)", url: "samsungapps://MainPage" },
-      { title: "Alliance Shield Galaxy Store", tag: "Galaxy Store", logoText: "AS", logoBg: "linear-gradient(135deg,#d97706,#ef4444)", url: "samsungapps://ProductDetail/com.rrivenx.shieldx" },
-      { title: "Files Shortcut (Galaxy Store)", tag: "Files", logoText: "📁", logoBg: "linear-gradient(135deg,#f59e0b,#fbbf24)", url: "samsungapps://ProductDetail/com.marc.files" },
-      { title: "S9 Launcher OS13 (Galaxy Store)", tag: "Launcher", logoText: "S9", logoBg: "linear-gradient(135deg,#111827,#3b82f6)", url: "samsungapps://ProductDetail/com.s9launcher.galaxy" },
-      { title: "XShare Galaxy Store", tag: "XShare", logoText: "XS", logoBg: "linear-gradient(135deg,#0284c7,#0ea5e9)", url: "samsungapps://Search?word=XShare" },
-      { title: "Open Smart Switch", tag: "Samsung", logoText: "S", logoBg: "linear-gradient(135deg,#2563eb,#60a5fa)", url: "intent://com.sec.android.easyMover/#Intent;scheme=android-app;end" },
-      { title: "Open Alliance Shield", tag: "Shield", logoText: "🛡", logoBg: "linear-gradient(135deg,#b91c1c,#f97316)", url: "intent://com.rrivenx.shieldx/#Intent;scheme=android-app;end" },
-      { title: "Open EasyShare Vivo", tag: "Vivo", logoText: "ES", logoBg: "linear-gradient(135deg,#0284c7,#38bdf8)", url: "intent://com.vivo.easyshare/#Intent;scheme=android-app;end" },
-      { title: "Open ShareMe Xiaomi", tag: "Xiaomi", logoText: "SM", logoBg: "linear-gradient(135deg,#0ea5e9,#0284c7)", url: "intent://com.xiaomi.midrop/#Intent;scheme=android-app;end" },
-      { title: "Open Phone Clone Oppo", tag: "Oppo / Realme", logoText: "⇄", logoBg: "linear-gradient(135deg,#16a34a,#0284c7)", url: "intent://com.coloros.backuprestore/#Intent;scheme=android-app;end" },
-      { title: "Clone Phone OnePlus", tag: "OnePlus", logoText: "⇄", logoBg: "linear-gradient(135deg,#dc2626,#111827)", url: "intent://com.oneplus.backuprestore/#Intent;scheme=android-app;end" },
-      { title: "Open Xshare Mini Infinix & Tecno", tag: "Infinix/Tecno", logoText: "XM", logoBg: "linear-gradient(135deg,#2563eb,#0ea5e9)", url: "intent://com.transsion.xshare/#Intent;scheme=android-app;end" },
-      { title: "Motorola Moto", tag: "Moto", logoText: "M", logoBg: "linear-gradient(135deg,#1e3a8a,#3b82f6)", url: "intent://com.motorola.ccc.ota/#Intent;scheme=android-app;end" },
-      { title: "Moto Secure", tag: "Moto", logoText: "MS", logoBg: "linear-gradient(135deg,#0f172a,#0284c7)", url: "intent://com.motorola.security/#Intent;scheme=android-app;end" },
-      { title: "Moto Hello You", tag: "Moto", logoText: "💬", logoBg: "linear-gradient(135deg,#1e293b,#0ea5e9)", url: "intent://com.motorola.helloyou/#Intent;scheme=android-app;end" },
-      { title: "Motorola Launcher", tag: "Launcher", logoText: "M", logoBg: "linear-gradient(135deg,#dc2626,#e11d48)", url: "intent://com.motorola.launcher3/#Intent;scheme=android-app;end" },
-      { title: "ASUS Phone Clone", tag: "ASUS", logoText: "A", logoBg: "linear-gradient(135deg,#2563eb,#38bdf8)", url: "intent://com.asus.datathransfer/#Intent;scheme=android-app;end" },
-      { title: "Open MyFiles App", tag: "My Files", logoText: "📂", logoBg: "linear-gradient(135deg,#eab308,#f59e0b)", url: "intent://com.sec.android.app.myfiles/#Intent;scheme=android-app;end" },
-      { title: "Open Android Files", tag: "Storage", logoText: "📁", logoBg: "linear-gradient(135deg,#059669,#34d399)", url: "intent:#Intent;action=android.intent.action.VIEW;type=resource/folder;end" },
-      { title: "Open Chrome Browser", tag: "Chrome", logoText: "CR", logoBg: "linear-gradient(135deg,#eab308,#22c55e)", url: "googlechrome://navigate?url=https://www.google.com" },
-      { title: "Samsung Internet Browser", tag: "Browser", logoText: "🌐", logoBg: "linear-gradient(135deg,#6366f1,#8b5cf6)", url: "intent://com.sec.android.app.sbrowser/#Intent;scheme=android-app;end" },
-      { title: "Open Calculator", tag: "Calculator", logoText: "±", logoBg: "linear-gradient(135deg,#0284c7,#2563eb)", url: "intent://com.sec.android.app.popupcalculator/#Intent;scheme=android-app;end" },
-      { title: "Open Home Launcher", tag: "Home", logoText: "S", logoBg: "linear-gradient(135deg,#1d4ed8,#3b82f6)", url: "intent:#Intent;action=android.intent.action.MAIN;category=android.intent.category.HOME;end" },
-      { title: "Open Accessibility", tag: "Accessibility", logoText: "♿", logoBg: "linear-gradient(135deg,#0284c7,#2563eb)", url: "intent:#Intent;action=android.settings.ACCESSIBILITY_SETTINGS;end" },
-      { title: "Login Google Account", tag: "Google", logoText: "G", logoBg: "linear-gradient(135deg,#ea4335,#4285f4)", url: "intent:#Intent;action=android.settings.ADD_ACCOUNT_SETTINGS;end" },
-      { title: "Open USB Settings", tag: "USB", logoText: "ψ", logoBg: "linear-gradient(135deg,#475569,#64748b)", url: "intent:#Intent;action=android.hardware.usb.action.USB_STATE;end" },
-      { title: "Open ADB / Dev Options", tag: "ADB", logoText: "ψ", logoBg: "linear-gradient(135deg,#334155,#64748b)", url: "intent:#Intent;action=android.settings.APPLICATION_DEVELOPMENT_SETTINGS;end" },
-      { title: "Open Package Disabler", tag: "Disabler", logoText: "PD", logoBg: "linear-gradient(135deg,#0d9488,#14b8a6)", url: "intent://com.ospolice.packagedisablerpremium/#Intent;scheme=android-app;end" }
+      { name: "Open Settings App", url: "intent://com.android.settings/#Intent;scheme=android-app;end", bg: "#2563eb", icon: ICONS.settings },
+      { name: "Open USB Settings / ADB", url: "intent://com.android.settings/.DevelopmentSettings#Intent;scheme=android-app;end", bg: "#4b5563", icon: ICONS.usb },
+      { name: "Open *#0*# (Test Mode)", url: "tel:*%230*%23", bg: "#16a34a", icon: ICONS.phone },
+      { name: "Open Samsung Dialer Call", url: "intent://com.samsung.android.dialer/#Intent;scheme=android-app;end", bg: "#15803d", icon: ICONS.phone },
+      { name: "Open Phone Dialer", url: "tel:", bg: "#22c55e", icon: ICONS.phone },
+      { name: "Open Google Assistant", url: "intent://com.google.android.apps.googleassistant/#Intent;scheme=android-app;end", bg: "#f8fafc", icon: ICONS.assistant },
+      { name: "Open Google Quick Search Box", url: "intent://com.google.android.googlequicksearchbox/#Intent;scheme=android-app;end", bg: "#f8fafc", icon: ICONS.google },
+      { name: "Open Login Google Account", url: "intent://com.google.android.gsf.login/#Intent;scheme=android-app;end", bg: "#f8fafc", icon: ICONS.google },
+      { name: "Open Set Screen Lock", url: "intent://com.google.android.gms/#Intent;scheme=promote_smartlock_scheme;end", bg: "#f59e0b", icon: ICONS.lock },
+      { name: "Open Chrome Browser", url: "intent://com.android.chrome/#Intent;scheme=android-app;end", bg: "#f8fafc", icon: ICONS.chrome },
+      { name: "Open YouTube App", url: "intent://com.google.android.youtube/#Intent;scheme=android-app;end", bg: "#dc2626", icon: ICONS.youtube },
+      { name: "Open Gmail", url: "intent://com.google.android.gm/#Intent;scheme=android-app;end", bg: "#f8fafc", icon: ICONS.gmail },
+      { name: "Open Google Maps", url: "intent://com.google.android.apps.maps/#Intent;scheme=android-app;end", bg: "#f8fafc", icon: ICONS.maps },
+      { name: "Open Accessibility", url: "intent://com.android.settings/.Settings$AccessibilitySettingsActivity#Intent;scheme=android-app;end", bg: "#0284c7", icon: ICONS.access },
+      { name: "Open Android Hidden Settings", url: "intent://com.android.settings/.SubSettings#Intent;scheme=android-app;end", bg: "#64748b", icon: ICONS.settings },
+      { name: "Open Calculator", url: "intent://com.sec.android.app.popupcalculator/#Intent;scheme=android-app;end", bg: "#0ea5e9", icon: ICONS.calc },
+      { name: "Open Samsung Galaxy Store", url: "samsungapps://MainPage", bg: "#e11d48", icon: ICONS.store },
+      { name: "Open Alliance Shield (Galaxy Store)", url: "samsungapps://ProductDetail/com.rrivenllc.shieldx", bg: "#b45309", icon: ICONS.shield },
+      { name: "Open Alliance Shield App", url: "intent://com.rrivenllc.shieldx/#Intent;scheme=android-app;end", bg: "#d97706", icon: ICONS.shield },
+      { name: "Open Files Shortcut (Galaxy Store)", url: "samsungapps://ProductDetail/org.aospstudio.files", bg: "#f59e0b", icon: ICONS.folder },
+      { name: "Open Android Hidden (Galaxy Store)", url: "samsungapps://ProductDetail/com.ceyhan.sets", bg: "#475569", icon: ICONS.settings },
+      { name: "Open S9 Launcher OS13 (Galaxy Store)", url: "samsungapps://ProductDetail/com.s9launcher.galaxy.launcher", bg: "#111827", text: "S9" },
+      { name: "Open Samsung My Files", url: "intent://com.sec.android.app.myfiles/#Intent;scheme=android-app;end", bg: "#f97316", icon: ICONS.folder },
+      { name: "Open Samsung Smart Switch", url: "intent://com.sec.android.easyMover/#Intent;scheme=android-app;end", bg: "#3b82f6", text: "S" },
+      { name: "Open Samsung Secure Folder", url: "intent://com.samsung.knox.securefolder/#Intent;scheme=android-app;end", bg: "#0284c7", icon: ICONS.lock },
+      { name: "Open Samsung Touch ID / Biometrics", url: "intent://com.android.settings/.biometrics.BiometricEnrollActivity#Intent;scheme=android-app;end", bg: "#db2777", icon: ICONS.lock },
+      { name: "Open Samsung Internet Browser", url: "intent://com.sec.android.app.sbrowser/#Intent;scheme=android-app;end", bg: "#6366f1", text: "e" },
+      { name: "Open Home Launcher", url: "intent://com.sec.android.app.launcher/#Intent;scheme=android-app;end", bg: "#1d4ed8", text: "S" },
+      { name: "Open Package Disabler", url: "intent://com.ospolice.packagedisablerpro/#Intent;scheme=android-app;end", bg: "#0f766e", icon: ICONS.android },
+      { name: "Open Xiaomi ShareMe", url: "intent://com.xiaomi.midrop/#Intent;scheme=android-app;end", bg: "#06b6d4", icon: ICONS.clone },
+      { name: "Open Mi File Manager", url: "intent://com.mi.android.globalFileexplorer/#Intent;scheme=android-app;end", bg: "#eab308", icon: ICONS.folder },
+      { name: "Open Vivo EasyShare App", url: "intent://com.vivo.easyshare/#Intent;scheme=android-app;end", bg: "#0ea5e9", icon: ICONS.clone },
+      { name: "Open OPPO Phone Clone", url: "intent://com.coloros.backuprestore/#Intent;scheme=android-app;end", bg: "#10b981", icon: ICONS.clone },
+      { name: "Open Clone Phone OnePlus", url: "intent://com.oneplus.backuprestore/#Intent;scheme=android-app;end", bg: "#ef4444", icon: ICONS.clone },
+      { name: "Open XShare Mini (Infinix & Tecno)", url: "intent://com.infinix.xshare/#Intent;scheme=android-app;end", bg: "#2563eb", icon: ICONS.clone },
+      { name: "Open Palm Store (Transsion)", url: "intent://com.transsion.palmstore/#Intent;scheme=android-app;end", bg: "#ec4899", icon: ICONS.store },
+      { name: "Open Motorola Moto", url: "intent://com.motorola.moto/#Intent;scheme=android-app;end", bg: "#1e3a8a", text: "M" },
+      { name: "Open Moto Secure", url: "intent://com.motorola.securityhub/#Intent;scheme=android-app;end", bg: "#0f172a", icon: ICONS.shield },
+      { name: "Open Moto Hello You", url: "intent://com.motorola.ccc.notification/#Intent;scheme=android-app;end", bg: "#1e293b", text: "M" },
+      { name: "Open Motorola Launcher", url: "intent://com.motorola.launcher3/#Intent;scheme=android-app;end", bg: "#dc2626", text: "M" },
+      { name: "Open ASUS Phone Clone", url: "intent://com.asus.datatransfer/#Intent;scheme=android-app;end", bg: "#0284c7", icon: ICONS.clone },
+      { name: "Open Activity Launcher (Latest)", url: "intent://de.szalkowski.activitylauncher/#Intent;scheme=android-app;end", bg: "#475569", icon: ICONS.settings }
     ];
 
-    const defaultItems = [
+    const frpApkGroups = [
       {
-        title: "Alliance Shield.Apk",
-        category: "APK Bypass",
-        photo: "",
-        desc: "Alliance Shield APK for Android FRP workflow.",
-        rarPass: "",
-        userId: "",
-        pass: "",
-        downloadUrl: "#",
-        mirrors: { mf: "#", mega: "#", gdrive: "#", direct: "#" }
+        title: "Android 11 & 12 APKs",
+        items: [
+          { name: "Enable ADB.apk (All versions)", url: "https://www.mediafire.com/", bg: "#0284c7" },
+          { name: "Package Disabler Pro.apk", url: "https://www.mediafire.com/", bg: "#0f766e" },
+          { name: "Package Disabler Pro 13.5.apk", url: "https://www.mediafire.com/", bg: "#115e59" },
+          { name: "Notification Bar Settings.apk", url: "https://www.mediafire.com/", bg: "#2563eb" },
+          { name: "Bar Settings.apk", url: "https://www.mediafire.com/", bg: "#3b82f6" },
+          { name: "Google Services Android 12.apk", url: "https://www.mediafire.com/", bg: "#16a34a" }
+        ]
       },
       {
-        title: "FRP Bypass.Apk & FRP Bypass Android 7.Apk",
-        category: "APK Bypass",
-        photo: "",
-        desc: "Classic FRP Bypass APK and Android 7 FRP Bypass APK.",
-        rarPass: "",
-        userId: "",
-        pass: "",
-        downloadUrl: "#",
-        mirrors: { mf: "#", mega: "#", gdrive: "#", direct: "#" }
+        title: "Android 5 / 6 / 7 / 8 / 9 / 10 APKs",
+        items: [
+          { name: "Google Account Manager 5.0 (Android_5_GAM.apk)", url: "https://www.mediafire.com/", bg: "#ea580c" },
+          { name: "Google Account Manager 6.0 (Android_6_GAM.apk)", url: "https://www.mediafire.com/", bg: "#d97706" },
+          { name: "Google Account Manager 7.0 (Android 7)", url: "https://www.mediafire.com/", bg: "#ca8a04" },
+          { name: "Google Account Manager 8.0.apk", url: "https://www.mediafire.com/", bg: "#65a30d" },
+          { name: "Google Account Manager 8-9-10 (Android_8-9-10_GAM.apk)", url: "https://www.mediafire.com/", bg: "#16a34a" },
+          { name: "FRP_Bypass.apk", url: "https://www.mediafire.com/", bg: "#059669" },
+          { name: "FRP Bypass Android 7.apk", url: "https://www.mediafire.com/", bg: "#0d9488" },
+          { name: "Settings.apk", url: "https://www.mediafire.com/", bg: "#2563eb" },
+          { name: "QuickShortcutMaker.apk", url: "https://www.mediafire.com/", bg: "#7c3aed" },
+          { name: "Test DPC.apk", url: "https://www.mediafire.com/", bg: "#4f46e5" }
+        ]
       },
       {
-        title: "Google Account Manager (GAM) 5.0 / 6.0 / 7.0 / 8.0 / 8-9-10.Apk",
-        category: "APK Bypass",
-        photo: "",
-        desc: "Google Account Manager APKs for Android 5 to 10.",
-        rarPass: "",
-        userId: "",
-        pass: "",
-        downloadUrl: "#",
-        mirrors: { mf: "#", mega: "#", gdrive: "#", direct: "#" }
-      },
-      {
-        title: "QuickShortcutMaker.Apk & Test DPC.Apk",
-        category: "APK Bypass",
-        photo: "",
-        desc: "QuickShortcutMaker and Test DPC APKs.",
-        rarPass: "",
-        userId: "",
-        pass: "",
-        downloadUrl: "#",
-        mirrors: { mf: "#", mega: "#", gdrive: "#", direct: "#" }
+        title: "MIUI 13/14, Launchers & Clone APKs",
+        items: [
+          { name: "Activity Launcher (Old Version Apk)", url: "https://www.mediafire.com/", bg: "#475569" },
+          { name: "Activity Manager.apk", url: "https://www.mediafire.com/", bg: "#334155" },
+          { name: "Activity Launcher2.apk", url: "https://www.mediafire.com/", bg: "#1e293b" },
+          { name: "EasyShare App (Old Version Apk)", warn: "Do Not Install New Version", url: "https://www.mediafire.com/", bg: "#0284c7" },
+          { name: "XSHARE INFINIX.apk", url: "https://www.mediafire.com/", bg: "#2563eb" },
+          { name: "Apex Launcher.apk", url: "https://www.mediafire.com/", bg: "#7c3aed" },
+          { name: "Nova Launcher.apk", url: "https://www.mediafire.com/", bg: "#dc2626" },
+          { name: "Alliance Shield.apk", url: "https://www.mediafire.com/", bg: "#b45309" },
+          { name: "Package Manager 70.apk", url: "https://www.mediafire.com/", bg: "#0f766e" },
+          { name: "Menu Button.apk", url: "https://www.mediafire.com/", bg: "#db2777" },
+          { name: "ES File Explorer.apk", url: "https://www.mediafire.com/", bg: "#ea580c" }
+        ]
       }
     ];
 
-    let allItems = [...defaultItems];
-    let activeCategory = "All Items";
+    function renderFrpShortcuts() {
+      const box = document.getElementById('frpShortcutsSection');
+      if (currentCategory !== 'FRP APK') {
+        box.style.display = 'none';
+        return;
+      }
+      box.style.display = 'block';
 
-    const shortcutsSection = document.getElementById("shortcutsSection");
-    const shortcutsGrid = document.getElementById("shortcutsGrid");
-    const feedList = document.getElementById("feedList");
-    const feedHeading = document.getElementById("feedHeading");
-    const searchInput = document.getElementById("searchInput");
-    const categoryBar = document.getElementById("categoryBar");
-    const resultCount = document.getElementById("resultCount");
+      const q = document.getElementById('searchInput').value.toLowerCase().trim();
 
-    function renderCategoryTabs() {
-      categoryBar.innerHTML = MAIN_SECTIONS.map(cat => `
-        <button class="cat-btn ${cat === activeCategory ? "active" : ""}" data-cat="${cat}">
-          ${cat}
-        </button>
-      `).join("");
-    }
-
-    function updateShortcutsVisibility() {
-      const show = (activeCategory === "All Items" || activeCategory === "APK Bypass");
-      shortcutsSection.style.display = show ? "block" : "none";
-    }
-
-    function renderShortcuts() {
-      const q = searchInput.value.trim().toLowerCase();
-      const list = !q
-        ? directShortcuts
-        : directShortcuts.filter(s => s.title.toLowerCase().includes(q) || s.tag.toLowerCase().includes(q));
-
-      shortcutsGrid.innerHTML = list.map(s => `
+      const filteredShortcuts = directShortcuts.filter(s => !q || s.name.toLowerCase().includes(q));
+      const shortcutsHtml = filteredShortcuts.map(s => `
         <a class="shortcut-card" href="${s.url}">
-          <span class="shortcut-left">
-            <span class="app-logo" style="background:${s.logoBg};">${s.logoText}</span>
-            <span class="shortcut-name">${s.title}</span>
-          </span>
-          <span class="shortcut-tag">${s.tag}</span>
+          <div class="shortcut-icon" style="background:${s.bg};">
+            ${s.icon ? s.icon : `<span>${s.text || 'APP'}</span>`}
+          </div>
+          <div class="shortcut-label">${s.name}</div>
+          <span class="shortcut-tag">OPEN</span>
         </a>
-      `).join("");
+      `).join('');
+
+      const groupsHtml = frpApkGroups.map(group => {
+        const items = group.items.filter(a => !q || a.name.toLowerCase().includes(q));
+        if (!items.length) return '';
+        const cards = items.map(a => `
+          <a class="shortcut-card" href="${a.url}" target="_blank" rel="noopener noreferrer">
+            <div class="shortcut-icon" style="background:${a.bg};">${ICONS.android}</div>
+            <div class="shortcut-label">
+              ${a.name}
+              ${a.warn ? `<span class="warn-note">(${a.warn})</span>` : ''}
+            </div>
+            <span class="shortcut-tag apk-tag">&#11015; APK</span>
+          </a>
+        `).join('');
+        return `
+          <div class="frp-sub-heading">${group.title}</div>
+          <div class="shortcut-grid">${cards}</div>
+        `;
+      }).join('');
+
+      box.innerHTML = `
+        <div class="frp-section-title">&#9889; FRP Bypass Direct App Shortcuts (Tap to Open)</div>
+        <div class="shortcut-grid">${shortcutsHtml || '<p style="color:#666;">No matching shortcut.</p>'}</div>
+        <hr class="divider-line" />
+        <div class="frp-section-title">&#128230; Direct FRP Bypass APKs (Download)</div>
+        ${groupsHtml}
+      `;
     }
 
-    function copyText(val) {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(val);
+    function handleSearch() {
+      renderFrpShortcuts();
+      renderPosts();
+    }
+
+    function toggleMenu() {
+      document.getElementById('menuOverlay').classList.toggle('open');
+    }
+
+    function closeMenuOutside(e) {
+      if (e.target.id === 'menuOverlay') toggleMenu();
+    }
+
+    function toggleSearch() {
+      const sb = document.getElementById('searchBar');
+      sb.classList.toggle('open');
+      if (sb.classList.contains('open')) {
+        document.getElementById('searchInput').focus();
       }
     }
 
-    function renderFeed() {
-      const q = searchInput.value.trim().toLowerCase();
-      feedHeading.textContent = activeCategory === "All Items"
-        ? "Latest Uploads & Downloads"
-        : `${activeCategory} • Downloads`;
+    function selectCategory(cat, el, closeDrawer = false) {
+      currentCategory = cat;
+      document.querySelectorAll('#menuList li').forEach(li => li.classList.remove('active'));
+      if (el) el.classList.add('active');
+      if (closeDrawer) toggleMenu();
+      showHome();
+      renderFrpShortcuts();
+      renderPosts();
+    }
 
-      const filtered = allItems.filter(item => {
-        const matchesCat =
-          activeCategory === "All Items" ||
-          (item.category || "").toLowerCase() === activeCategory.toLowerCase();
-        const matchesQuery =
-          !q ||
-          (item.title || "").toLowerCase().includes(q) ||
-          (item.category || "").toLowerCase().includes(q) ||
-          (item.desc || "").toLowerCase().includes(q);
-        return matchesCat && matchesQuery;
-      });
+    function showHome() {
+      document.getElementById('articleView').style.display = 'none';
+      document.getElementById('homeView').style.display = 'block';
+      window.scrollTo(0, 0);
+    }
 
-      resultCount.textContent = `Showing ${filtered.length} items`;
+    function openArticle(index) {
+      const item = allTools[index];
+      if (!item) return;
 
-      if (filtered.length === 0) {
-        feedList.innerHTML = `
-          <div class="item-card">
-            <div class="item-body">
-              <div class="item-title">No items uploaded in "${activeCategory}" yet</div>
-              <div class="item-desc">Owner can add items using the + button at the bottom.</div>
-            </div>
-          </div>
-        `;
+      const propsHtml = (item.properties || []).map(p => `<li>${p}</li>`).join('');
+      const stepsHtml = (item.how_to_use || []).map(s => `<li>${s}</li>`).join('');
+      const updatesHtml = (item.changelog || []).map(u => `<li>${u}</li>`).join('');
+
+      document.getElementById('articleContent').innerHTML = `
+        <h1 class="article-title">${item.name}</h1>
+        <div class="article-author">&#9997; SRMOBILETECH &bull; ${item.date || 'December 15, 2026'}</div>
+        <p class="excerpt">${item.summary || ''}</p>
+        ${item.image ? `<img class="article-img" src="${item.image}" alt="${item.name}" />` : ''}
+
+        ${propsHtml ? `<div class="sec-heading">Tool Properties:</div><ul class="article-list">${propsHtml}</ul>` : ''}
+        ${stepsHtml ? `<div class="sec-heading">How To Use The Tool:</div><ul class="article-list">${stepsHtml}</ul>` : ''}
+        ${updatesHtml ? `<div class="sec-heading">Supported Models & Updates:</div><ul class="article-list">${updatesHtml}</ul>` : ''}
+
+        <div class="cred-box">
+          <div><strong>Category:</strong> ${item.category}</div>
+          ${item.rar_password ? `<div><strong>Password RAR =</strong> ${item.rar_password}</div>` : ''}
+          ${item.tool_username ? `<div><strong>Username:</strong> ${item.tool_username}</div>` : ''}
+          ${item.tool_password ? `<div><strong>Pass:</strong> ${item.tool_password}</div>` : ''}
+        </div>
+
+        <a class="download-btn" href="${item.link}" target="_blank" rel="noopener noreferrer">
+          &#11015; DOWNLOAD FILE NOW
+        </a>
+      `;
+
+      document.getElementById('homeView').style.display = 'none';
+      document.getElementById('articleView').style.display = 'block';
+      window.scrollTo(0, 0);
+    }
+
+    function renderPosts() {
+      const q = document.getElementById('searchInput').value.toLowerCase().trim();
+      const container = document.getElementById('postsContainer');
+
+      const filtered = allTools
+        .map((item, idx) => ({ item, idx }))
+        .filter(({ item }) => {
+          const matchCat = currentCategory === 'ALL' || (item.category || '').toUpperCase() === currentCategory;
+          const matchText = !q ||
+            (item.name || '').toLowerCase().includes(q) ||
+            (item.summary || '').toLowerCase().includes(q);
+          return matchCat && matchText;
+        });
+
+      if (!filtered.length) {
+        if (currentCategory === 'FRP APK') {
+          container.innerHTML = '';
+        } else {
+          container.innerHTML = `<p style="text-align:center;padding:24px;color:#666;">Is category mein abhi koi post nahi hai.</p>`;
+        }
         return;
       }
 
-      feedList.innerHTML = filtered.map(item => {
-        const creds = [];
-        if (item.rarPass) {
-          creds.push(`<span class="cred-chip">RAR Pass: <b>${item.rarPass}</b> <button class="copy-mini" onclick="copyText('${item.rarPass.replace(/'/g, "\\'")}')">Copy</button></span>`);
-        }
-        if (item.userId) {
-          creds.push(`<span class="cred-chip">User ID: <b>${item.userId}</b> <button class="copy-mini" onclick="copyText('${item.userId.replace(/'/g, "\\'")}')">Copy</button></span>`);
-        }
-        if (item.pass) {
-          creds.push(`<span class="cred-chip">Password: <b>${item.pass}</b> <button class="copy-mini" onclick="copyText('${item.pass.replace(/'/g, "\\'")}')">Copy</button></span>`);
-        }
-
-        const btns = [];
-        if (item.downloadUrl) btns.push(`<a class="btn btn-dl" href="${item.downloadUrl}" target="_blank" rel="noopener noreferrer">Download</a>`);
-        if (item.mirrors?.mf) btns.push(`<a class="btn btn-mf" href="${item.mirrors.mf}" target="_blank" rel="noopener noreferrer">MediaFire</a>`);
-        if (item.mirrors?.mega) btns.push(`<a class="btn btn-mega" href="${item.mirrors.mega}" target="_blank" rel="noopener noreferrer">Mega.nz</a>`);
-        if (item.mirrors?.gdrive) btns.push(`<a class="btn btn-gdrive" href="${item.mirrors.gdrive}" target="_blank" rel="noopener noreferrer">Google Drive</a>`);
-        if (item.mirrors?.direct) btns.push(`<a class="btn btn-direct" href="${item.mirrors.direct}" target="_blank" rel="noopener noreferrer">Direct Link</a>`);
-
-        const photoHtml = item.photo
-          ? `<img class="item-thumb" src="${item.photo}" alt="${item.title}" />`
-          : "";
-
-        return `
-          <article class="item-card">
-            ${photoHtml}
-            <div class="item-body">
-              <div class="item-top">
-                <span class="badge">${item.category}</span>
-                <span class="meta">Only Download</span>
+      container.innerHTML = filtered.map(({ item, idx }, i) => {
+        const imgSrc = item.image || 'logo.png';
+        if (i === 0) {
+          return `
+            <div class="featured-card" onclick="openArticle(${idx})">
+              <div class="featured-img-wrap">
+                <img src="${imgSrc}" alt="${item.name}" />
+                <span class="cat-badge">${item.category || 'FREE TOOL'}</span>
               </div>
-              <h3 class="item-title">${item.title}</h3>
-              <p class="item-desc">${item.desc || ""}</p>
-              ${creds.length ? `<div class="creds-box">${creds.join("")}</div>` : ""}
-              <div class="actions">${btns.join("")}</div>
+              <div class="green-title-box">${item.name}</div>
+              <div class="meta-row">
+                <span>${item.date || 'December 15, 2026'}</span>
+                <span class="comment-badge">0</span>
+              </div>
+              <p class="excerpt">${item.summary || ''}</p>
             </div>
-          </article>
+          `;
+        }
+        return `
+          <div class="compact-card" onclick="openArticle(${idx})">
+            <img src="${imgSrc}" alt="${item.name}" />
+            <div class="compact-info">
+              <div class="compact-title-box">${item.name}</div>
+              <div class="compact-date">${item.date || 'December 15, 2026'}</div>
+            </div>
+          </div>
         `;
-      }).join("");
+      }).join('');
     }
 
-    async function loadLiveData() {
-      try {
-        const res = await fetch(`./${DATA_FILE_PATH}?t=${Date.now()}`);
-        if (res.ok) {
-          const json = await res.json();
-          if (Array.isArray(json) && json.length > 0) allItems = json;
-        }
-      } catch (e) {}
-      renderCategoryTabs();
-      updateShortcutsVisibility();
-      renderFeed();
-    }
-
-    categoryBar.addEventListener("click", e => {
-      const btn = e.target.closest(".cat-btn");
-      if (!btn) return;
-      activeCategory = btn.dataset.cat;
-      renderCategoryTabs();
-      updateShortcutsVisibility();
-      renderShortcuts();
-      renderFeed();
-    });
-
-    searchInput.addEventListener("input", () => {
-      renderShortcuts();
-      renderFeed();
-    });
-
-    const ownerModal = document.getElementById("ownerModal");
-    const openPlusBtn = document.getElementById("openPlusBtn");
-    const closeModalBtn = document.getElementById("closeModalBtn");
-    const pinStep = document.getElementById("pinStep");
-    const panelStep = document.getElementById("panelStep");
-    const ownerPinInput = document.getElementById("ownerPinInput");
-    const unlockBtn = document.getElementById("unlockBtn");
-    const lockBtn = document.getElementById("lockBtn");
-    const publishBtn = document.getElementById("publishBtn");
-    const modalStatus = document.getElementById("modalStatus");
-    const ghTokenInput = document.getElementById("ghTokenInput");
-
-    function showStatus(msg) {
-      modalStatus.textContent = msg;
-      modalStatus.classList.add("show");
-    }
-
-    openPlusBtn.addEventListener("click", () => {
-      ownerModal.classList.add("open");
-      modalStatus.classList.remove("show");
-      const savedToken = localStorage.getItem("sr_gh_token");
-      if (savedToken) ghTokenInput.value = savedToken;
-    });
-
-    closeModalBtn.addEventListener("click", () => ownerModal.classList.remove("open"));
-
-    unlockBtn.addEventListener("click", () => {
-      if (ownerPinInput.value.trim() === OWNER_PIN) {
-        pinStep.style.display = "none";
-        panelStep.style.display = "block";
-        modalStatus.classList.remove("show");
-      } else {
-        showStatus("Galat PIN! Sahi PIN (7860) daalein.");
-      }
-    });
-
-    lockBtn.addEventListener("click", () => {
-      panelStep.style.display = "none";
-      pinStep.style.display = "block";
-      ownerPinInput.value = "";
-      modalStatus.classList.remove("show");
-    });
-
-    function fileToBase64(file) {
-      return new Promise((resolve, reject) => {
-        const reader = new FileReader();
-        reader.onload = () => resolve(reader.result.split(",")[1]);
-        reader.onerror = reject;
-        reader.readAsDataURL(file);
+    fetch('data.json')
+      .then(res => res.json())
+      .then(data => {
+        allTools = data;
+        renderPosts();
+      })
+      .catch(() => {
+        document.getElementById('postsContainer').innerHTML =
+          `<p style="color:red;text-align:center;padding:20px;">data.json load nahi ho paya.</p>`;
       });
-    }
-
-    async function githubPutFile(token, path, base64Content, commitMsg) {
-      const apiUrl = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${path}`;
-      let sha = null;
-      const checkRes = await fetch(apiUrl, { headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" } });
-      if (checkRes.ok) {
-        const existing = await checkRes.json();
-        sha = existing.sha;
-      }
-      const body = { message: commitMsg, content: base64Content, branch: GITHUB_BRANCH };
-      if (sha) body.sha = sha;
-      const putRes = await fetch(apiUrl, {
-        method: "PUT",
-        headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
-        body: JSON.stringify(body)
-      });
-      if (!putRes.ok) {
-        const errData = await putRes.json().catch(() => ({}));
-        throw new Error(errData.message || "GitHub upload failed");
-      }
-      return putRes.json();
-    }
-
-    publishBtn.addEventListener("click", async () => {
-      const token = ghTokenInput.value.trim();
-      const folder = document.getElementById("folderInput").value.trim() || "Software PC";
-      const title = document.getElementById("itemTitleInput").value.trim();
-      const desc = document.getElementById("itemDescInput").value.trim();
-      const rarPass = document.getElementById("rarPassInput").value.trim();
-      const userId = document.getElementById("userIdInput").value.trim();
-      const pass = document.getElementById("passInput").value.trim();
-      const photoFileInput = document.getElementById("photoUploadInput");
-      let photoUrl = document.getElementById("photoUrlInput").value.trim();
-      const fileInput = document.getElementById("fileUploadInput");
-      const mf = document.getElementById("mfLinkInput").value.trim();
-      const mega = document.getElementById("megaLinkInput").value.trim();
-      const gdrive = document.getElementById("gdriveLinkInput").value.trim();
-      const direct = document.getElementById("directLinkInput").value.trim();
-
-      if (!token) { showStatus("Pehle GitHub Token daalein."); return; }
-      if (!title) { showStatus("Title zaroor likhein."); return; }
-
-      localStorage.setItem("sr_gh_token", token);
-      publishBtn.disabled = true;
-
-      try {
-        const safeFolder = folder.toLowerCase().replace(/[^a-z0-9_-]+/g, "-");
-
-        if (photoFileInput.files && photoFileInput.files[0]) {
-          const pFile = photoFileInput.files[0];
-          showStatus(`Uploading photo ${pFile.name}...`);
-          const pB64 = await fileToBase64(pFile);
-          const pName = `${Date.now()}-${pFile.name.replace(/[^a-zA-Z0-9._-]+/g, "_")}`;
-          const pPath = `uploads/${safeFolder}/photos/${pName}`;
-          await githubPutFile(token, pPath, pB64, `Upload photo ${pFile.name}`);
-          photoUrl = `https://${GITHUB_OWNER}.github.io/${GITHUB_REPO}/${pPath}`;
-        }
-
-        let uploadedDirectUrl = direct;
-        if (fileInput.files && fileInput.files[0]) {
-          const file = fileInput.files[0];
-          showStatus(`Uploading ${file.name}...`);
-          const b64 = await fileToBase64(file);
-          const safeFileName = `${Date.now()}-${file.name.replace(/[^a-zA-Z0-9._-]+/g, "_")}`;
-          const repoFilePath = `uploads/${safeFolder}/${safeFileName}`;
-          await githubPutFile(token, repoFilePath, b64, `Upload ${file.name} to ${safeFolder}`);
-          uploadedDirectUrl = `https://${GITHUB_OWNER}.github.io/${GITHUB_REPO}/${repoFilePath}`;
-        }
-
-        const newEntry = {
-          title,
-          category: folder,
-          photo: photoUrl || "",
-          desc: desc || "",
-          rarPass: rarPass || "",
-          userId: userId || "",
-          pass: pass || "",
-          downloadUrl: uploadedDirectUrl || mf || mega || gdrive || "#",
-          mirrors: { mf: mf || "", mega: mega || "", gdrive: gdrive || "", direct: uploadedDirectUrl || "" }
-        };
-
-        allItems.unshift(newEntry);
-        showStatus("Publishing to live site...");
-        const jsonBase64 = btoa(unescape(encodeURIComponent(JSON.stringify(allItems, null, 2))));
-        await githubPutFile(token, DATA_FILE_PATH, jsonBase64, `Publish ${title} in ${folder}`);
-
-        renderCategoryTabs();
-        updateShortcutsVisibility();
-        renderFeed();
-
-        document.getElementById("itemTitleInput").value = "";
-        document.getElementById("itemDescInput").value = "";
-        document.getElementById("rarPassInput").value = "";
-        document.getElementById("userIdInput").value = "";
-        document.getElementById("passInput").value = "";
-        photoFileInput.value = "";
-        document.getElementById("photoUrlInput").value = "";
-        fileInput.value = "";
-        document.getElementById("mfLinkInput").value = "";
-        document.getElementById("megaLinkInput").value = "";
-        document.getElementById("gdriveLinkInput").value = "";
-        document.getElementById("directLinkInput").value = "";
-
-        showStatus("Done! Public ke liye live publish ho gaya.");
-      } catch (err) {
-        showStatus("Error: " + err.message);
-      } finally {
-        publishBtn.disabled = false;
-      }
-    });
-
-    renderCategoryTabs();
-    updateShortcutsVisibility();
-    renderShortcuts();
-    renderFeed();
-    loadLiveData();
   </script>
 </body>
 </html>
