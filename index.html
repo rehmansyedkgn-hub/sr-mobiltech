@@ -369,29 +369,34 @@
 </head>
 <body>
 
-  <!-- Yellow Header with SRMOBILETECH Logo -->
+  <!-- Yellow Header with SR MOBILE TECH Multi-Color Logo -->
   <header class="topbar">
     <button class="icon-btn" onclick="toggleMenu()" aria-label="Menu">&#9776;</button>
     <div class="logo-wrap" onclick="selectCategory('ALL', document.querySelector('#menuList li'))">
-      <svg width="230" height="50" viewBox="0 0 230 50" xmlns="http://www.w3.org/2000/svg">
+      <svg width="235" height="50" viewBox="0 0 235 50" xmlns="http://www.w3.org/2000/svg">
         <defs>
-          <linearGradient id="srBlueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#00a8ff"/>
-            <stop offset="55%" stop-color="#0055ff"/>
-            <stop offset="100%" stop-color="#a800ff"/>
+          <linearGradient id="srCircuitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#00b4ff"/>
+            <stop offset="100%" stop-color="#0055ff"/>
+          </linearGradient>
+          <linearGradient id="arcGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#00d2ff"/>
+            <stop offset="55%" stop-color="#4f46e5"/>
+            <stop offset="100%" stop-color="#d946ef"/>
           </linearGradient>
         </defs>
-        <text x="26" y="13" fill="url(#srBlueGrad)" font-family="Segoe UI, Arial, sans-serif" font-weight="900" font-size="13">SR</text>
-        <rect x="7" y="15" width="15" height="24" rx="3" fill="url(#srBlueGrad)"/>
-        <rect x="9.5" y="18" width="10" height="17" rx="1.5" fill="#0f172a"/>
-        <circle cx="14.5" cy="26.5" r="4.5" fill="#22c55e"/>
-        <path d="M12.5 26.5l1.4 1.5 2.7-3" stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-        <rect x="26" y="21" width="14" height="18" rx="3" fill="url(#srBlueGrad)"/>
-        <path d="M29 21v-3.5a4 4 0 0 1 8 0V21" stroke="url(#srBlueGrad)" stroke-width="2.5" fill="none"/>
-        <path d="M4 34c38 11 148 11 198 0" stroke="url(#srBlueGrad)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-        <text x="45" y="34" fill="url(#srBlueGrad)" font-family="Segoe UI, Arial, sans-serif" font-weight="900" font-size="16" letter-spacing="0.3">SRMOBILE</text>
-        <text x="131" y="34" fill="#111111" font-family="Segoe UI, Arial, sans-serif" font-weight="900" font-size="16" letter-spacing="0.3">TECH</text>
-        <text x="115" y="46" text-anchor="middle" fill="#111111" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="7.5" letter-spacing="1.2">MOBILE REPAIR &bull; FRP UNLOCK</text>
+        <text x="27" y="13" fill="url(#srCircuitGrad)" font-family="Segoe UI, Arial, sans-serif" font-weight="900" font-size="13">SR</text>
+        <rect x="8" y="15" width="15" height="24" rx="3" fill="url(#srCircuitGrad)"/>
+        <rect x="10.5" y="18" width="10" height="17" rx="1.5" fill="#0f172a"/>
+        <circle cx="15.5" cy="26.5" r="4.5" fill="#22c55e"/>
+        <path d="M13.5 26.5l1.4 1.5 2.7-3" stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="27" y="21" width="14" height="18" rx="3" fill="url(#srCircuitGrad)"/>
+        <path d="M30 21v-3.5a4 4 0 0 1 8 0V21" stroke="url(#srCircuitGrad)" stroke-width="2.5" fill="none"/>
+        <path d="M4 34c38 11 154 11 206 0" stroke="url(#arcGrad)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <text x="46" y="34" fill="#0066ff" font-family="Segoe UI, Arial, sans-serif" font-weight="900" font-size="15.5" letter-spacing="0.2">SR</text>
+        <text x="68" y="34" fill="#ef233c" font-family="Segoe UI, Arial, sans-serif" font-weight="900" font-size="15.5" letter-spacing="0.2">MOBILE</text>
+        <text x="131" y="34" fill="#6d28d9" font-family="Segoe UI, Arial, sans-serif" font-weight="900" font-size="15.5" letter-spacing="0.2">TECH</text>
+        <text x="120" y="46" text-anchor="middle" fill="#111111" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="7.5" letter-spacing="1.2">MOBILE REPAIR &bull; FRP UNLOCK</text>
       </svg>
     </div>
     <button class="icon-btn" onclick="toggleSearch()" aria-label="Search">&#128269;</button>
@@ -445,10 +450,10 @@
 
     const DEFAULT_CARD_SVG = "data:image/svg+xml;utf8," + encodeURIComponent(
       `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-        <rect width="400" height="220" fill="#0f172a"/>
-        <rect x="20" y="20" width="360" height="180" rx="14" fill="#1e293b" stroke="#00b884" stroke-width="3"/>
-        <text x="200" y="105" text-anchor="middle" fill="#f5e614" font-family="Arial, sans-serif" font-weight="900" font-size="28">SRMOBILETECH</text>
-        <text x="200" y="140" text-anchor="middle" fill="#00e5a8" font-family="Arial, sans-serif" font-weight="700" font-size="15">MOBILE REPAIR &amp; FRP UNLOCK</text>
+        <rect width="400" height="220" fill="#f5e614"/>
+        <rect x="20" y="20" width="360" height="180" rx="14" fill="#0f172a" stroke="#00b884" stroke-width="3"/>
+        <text x="200" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="28"><tspan fill="#00b4ff">SR </tspan><tspan fill="#ef233c">MOBILE </tspan><tspan fill="#a855f7">TECH</tspan></text>
+        <text x="200" y="136" text-anchor="middle" fill="#00e5a8" font-family="Arial, sans-serif" font-weight="700" font-size="14">MOBILE REPAIR &amp; FRP UNLOCK</text>
       </svg>`
     );
 
@@ -457,7 +462,7 @@
         name: "DarsUnlocker Login Unlock Tool Free Download – Latest Version 2026",
         category: "FREE TOOL",
         date: "December 14, 2026",
-        summary: "Looking for the DarsUnlocker Login Unlock Tool Free Download? DarsUnlocker is a mobile servicing tool name associated with Android device maintenance and unlocking-related workflows.",
+        summary: "DarsUnlocker is a mobile servicing tool for Android device maintenance, FRP bypass, factory reset, and unlocking-related workflows.",
         link: "https://www.mediafire.com/",
         rar_password: "srmobiletech",
         properties: [
@@ -472,22 +477,6 @@
         ],
         changelog: [
           "Added Latest 2026 Android 15/16/17 FRP Bypass Support"
-        ]
-      },
-      {
-        name: "JioBharat V3 4G (JBV191M1) Flash File – Stock ROM (100% Tested)",
-        category: "SOFTWARE",
-        date: "December 12, 2026",
-        summary: "100% tested official Stock ROM firmware for JioBharat V3 4G (JBV191M1) to fix hang on logo, dead boot, network issues, and software errors.",
-        link: "https://www.mediafire.com/",
-        rar_password: "srmobiletech",
-        properties: [
-          "Dead Solution & Hang on Logo Fix",
-          "Hard Brick Fix & 100% Tested Stock ROM"
-        ],
-        how_to_use: [
-          "Download and extract using password srmobiletech.",
-          "Flash firmware using supported tool."
         ]
       }
     ];
