@@ -4,7 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SRMOBILETECH - Mobile Repair & FRP Unlock</title>
-  <link rel="icon" type="image/png" href="logo.png" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Arial, sans-serif; }
     body { background: #ffffff; color: #222222; }
@@ -27,7 +26,7 @@
       font-size: 28px;
       font-weight: 700;
       color: #ffffff;
-      text-shadow: 0 1px 2px rgba(0,0,0,0.25);
+      text-shadow: 0 1px 2px rgba(0,0,0,0.28);
       cursor: pointer;
       padding: 4px 8px;
       line-height: 1;
@@ -37,12 +36,6 @@
       align-items: center;
       justify-content: center;
       cursor: pointer;
-    }
-    .logo-wrap img {
-      height: 56px;
-      max-width: 230px;
-      object-fit: contain;
-      display: block;
     }
 
     /* Search Bar Dropdown */
@@ -67,7 +60,7 @@
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(15, 18, 22, 0.82);
+      background: rgba(15, 18, 22, 0.85);
       backdrop-filter: blur(2px);
       z-index: 1200;
       padding: 14px 22px;
@@ -146,7 +139,7 @@
       text-transform: uppercase;
     }
     .frp-sub-heading {
-      font-size: 16px;
+      font-size: 15px;
       font-weight: 800;
       color: #111827;
       background: #fef08a;
@@ -196,13 +189,14 @@
       font-size: 15px;
       color: #fff;
     }
-    .shortcut-icon svg {
-      width: 24px;
-      height: 24px;
-    }
-    .shortcut-label {
-      flex: 1;
-      line-height: 1.25;
+    .shortcut-icon svg { width: 24px; height: 24px; }
+    .shortcut-label { flex: 1; line-height: 1.25; }
+    .shortcut-sub {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      color: #6b7280;
+      margin-top: 2px;
     }
     .shortcut-tag {
       font-size: 11.5px;
@@ -237,9 +231,9 @@
     .featured-img-wrap {
       position: relative;
       width: 100%;
-      border-radius: 4px;
+      border-radius: 6px;
       overflow: hidden;
-      background: #111;
+      background: #0f172a;
       margin-bottom: 12px;
     }
     .featured-img-wrap img { width: 100%; max-height: 340px; object-fit: cover; display: block; }
@@ -296,9 +290,9 @@
       width: 118px;
       height: 88px;
       object-fit: cover;
-      border-radius: 4px;
+      border-radius: 6px;
       flex-shrink: 0;
-      background: #111;
+      background: #0f172a;
     }
     .compact-info { flex: 1; }
     .compact-title-box {
@@ -375,11 +369,17 @@
 </head>
 <body>
 
-  <!-- Yellow Header -->
+  <!-- Yellow Header with Built-in SVG Logo -->
   <header class="topbar">
     <button class="icon-btn" onclick="toggleMenu()" aria-label="Menu">&#9776;</button>
     <div class="logo-wrap" onclick="selectCategory('ALL', document.querySelector('#menuList li'))">
-      <img src="logo.png" alt="SRMOBILETECH" />
+      <svg width="215" height="46" viewBox="0 0 215 46" xmlns="http://www.w3.org/2000/svg">
+        <rect x="2" y="4" width="211" height="38" rx="9" fill="#0f172a"/>
+        <rect x="7" y="9" width="28" height="28" rx="6" fill="#00b884"/>
+        <path d="M18 14h6l-3 7h5l-8 11 2-8h-5l3-10z" fill="#0f172a"/>
+        <text x="43" y="29" fill="#f5e614" font-family="Segoe UI, Arial, sans-serif" font-weight="900" font-size="17" letter-spacing="0.5">SRMOBILE</text>
+        <text x="135" y="29" fill="#00e5a8" font-family="Segoe UI, Arial, sans-serif" font-weight="900" font-size="17" letter-spacing="0.5">TECH</text>
+      </svg>
     </div>
     <button class="icon-btn" onclick="toggleSearch()" aria-label="Search">&#128269;</button>
   </header>
@@ -432,6 +432,15 @@
     let allTools = [];
     let currentCategory = 'ALL';
 
+    const DEFAULT_CARD_SVG = "data:image/svg+xml;utf8," + encodeURIComponent(
+      `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
+        <rect width="400" height="220" fill="#0f172a"/>
+        <rect x="20" y="20" width="360" height="180" rx="14" fill="#1e293b" stroke="#00b884" stroke-width="3"/>
+        <text x="200" y="105" text-anchor="middle" fill="#f5e614" font-family="Arial, sans-serif" font-weight="900" font-size="28">SRMOBILETECH</text>
+        <text x="200" y="140" text-anchor="middle" fill="#00e5a8" font-family="Arial, sans-serif" font-weight="700" font-size="15">MOBILE REPAIR &amp; FRP UNLOCK</text>
+      </svg>`
+    );
+
     const ICONS = {
       settings: `<svg viewBox="0 0 24 24" fill="#fff"><path d="M19.14 12.94c.04-.3.06-.61.06-.94s-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.49.49 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.48.48 0 0 0-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.49.49 0 0 0-.59.22L2.74 8.87a.48.48 0 0 0 .12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32a.49.49 0 0 0-.12-.61l-2.01-1.58zM12 15.6A3.6 3.6 0 1 1 12 8.4a3.6 3.6 0 0 1 0 7.2z"/></svg>`,
       usb: `<svg viewBox="0 0 24 24" fill="#fff"><path d="M15 7v4h1v2h-3V5h2l-3-4-3 4h2v8H8v-2.07c.7-.37 1.2-1.08 1.2-1.93 0-1.21-.99-2.2-2.2-2.2-1.21 0-2.2.99-2.2 2.2 0 .85.5 1.56 1.2 1.93V13c0 1.11.89 2 2 2h3v3.05c-.71.37-1.2 1.1-1.2 1.95a2.2 2.2 0 0 0 4.4 0c0-.85-.49-1.58-1.2-1.95V15h3c1.11 0 2-.89 2-2v-2h1V7h-4z"/></svg>`,
@@ -452,49 +461,48 @@
       android: `<svg viewBox="0 0 24 24" fill="#fff"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67c-.19-.28-.54-.37-.83-.22-.3.16-.42.54-.26.85l1.84 3.18C4.08 10.75 2.5 13.06 2.5 15.75h19c0-2.69-1.58-5-3.9-6.27zM8.5 13.25a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm7 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg>`
     };
 
-    const directShortcuts = [
-      { name: "Open Settings App", url: "intent://com.android.settings/#Intent;scheme=android-app;end", bg: "#2563eb", icon: ICONS.settings },
-      { name: "Open USB Settings / ADB", url: "intent://com.android.settings/.DevelopmentSettings#Intent;scheme=android-app;end", bg: "#4b5563", icon: ICONS.usb },
-      { name: "Open *#0*# (Test Mode)", url: "tel:*%230*%23", bg: "#16a34a", icon: ICONS.phone },
-      { name: "Open Samsung Dialer Call", url: "intent://com.samsung.android.dialer/#Intent;scheme=android-app;end", bg: "#15803d", icon: ICONS.phone },
-      { name: "Open Phone Dialer", url: "tel:", bg: "#22c55e", icon: ICONS.phone },
-      { name: "Open Google Assistant", url: "intent://com.google.android.apps.googleassistant/#Intent;scheme=android-app;end", bg: "#f8fafc", icon: ICONS.assistant },
-      { name: "Open Google Quick Search Box", url: "intent://com.google.android.googlequicksearchbox/#Intent;scheme=android-app;end", bg: "#f8fafc", icon: ICONS.google },
-      { name: "Open Login Google Account", url: "intent://com.google.android.gsf.login/#Intent;scheme=android-app;end", bg: "#f8fafc", icon: ICONS.google },
-      { name: "Open Set Screen Lock", url: "intent://com.google.android.gms/#Intent;scheme=promote_smartlock_scheme;end", bg: "#f59e0b", icon: ICONS.lock },
-      { name: "Open Chrome Browser", url: "intent://com.android.chrome/#Intent;scheme=android-app;end", bg: "#f8fafc", icon: ICONS.chrome },
-      { name: "Open YouTube App", url: "intent://com.google.android.youtube/#Intent;scheme=android-app;end", bg: "#dc2626", icon: ICONS.youtube },
-      { name: "Open Gmail", url: "intent://com.google.android.gm/#Intent;scheme=android-app;end", bg: "#f8fafc", icon: ICONS.gmail },
-      { name: "Open Google Maps", url: "intent://com.google.android.apps.maps/#Intent;scheme=android-app;end", bg: "#f8fafc", icon: ICONS.maps },
-      { name: "Open Accessibility", url: "intent://com.android.settings/.Settings$AccessibilitySettingsActivity#Intent;scheme=android-app;end", bg: "#0284c7", icon: ICONS.access },
-      { name: "Open Android Hidden Settings", url: "intent://com.android.settings/.SubSettings#Intent;scheme=android-app;end", bg: "#64748b", icon: ICONS.settings },
-      { name: "Open Calculator", url: "intent://com.sec.android.app.popupcalculator/#Intent;scheme=android-app;end", bg: "#0ea5e9", icon: ICONS.calc },
-      { name: "Open Samsung Galaxy Store", url: "samsungapps://MainPage", bg: "#e11d48", icon: ICONS.store },
-      { name: "Open Alliance Shield (Galaxy Store)", url: "samsungapps://ProductDetail/com.rrivenllc.shieldx", bg: "#b45309", icon: ICONS.shield },
-      { name: "Open Alliance Shield App", url: "intent://com.rrivenllc.shieldx/#Intent;scheme=android-app;end", bg: "#d97706", icon: ICONS.shield },
-      { name: "Open Files Shortcut (Galaxy Store)", url: "samsungapps://ProductDetail/org.aospstudio.files", bg: "#f59e0b", icon: ICONS.folder },
-      { name: "Open Android Hidden (Galaxy Store)", url: "samsungapps://ProductDetail/com.ceyhan.sets", bg: "#475569", icon: ICONS.settings },
-      { name: "Open S9 Launcher OS13 (Galaxy Store)", url: "samsungapps://ProductDetail/com.s9launcher.galaxy.launcher", bg: "#111827", text: "S9" },
-      { name: "Open Samsung My Files", url: "intent://com.sec.android.app.myfiles/#Intent;scheme=android-app;end", bg: "#f97316", icon: ICONS.folder },
-      { name: "Open Samsung Smart Switch", url: "intent://com.sec.android.easyMover/#Intent;scheme=android-app;end", bg: "#3b82f6", text: "S" },
-      { name: "Open Samsung Secure Folder", url: "intent://com.samsung.knox.securefolder/#Intent;scheme=android-app;end", bg: "#0284c7", icon: ICONS.lock },
-      { name: "Open Samsung Touch ID / Biometrics", url: "intent://com.android.settings/.biometrics.BiometricEnrollActivity#Intent;scheme=android-app;end", bg: "#db2777", icon: ICONS.lock },
-      { name: "Open Samsung Internet Browser", url: "intent://com.sec.android.app.sbrowser/#Intent;scheme=android-app;end", bg: "#6366f1", text: "e" },
-      { name: "Open Home Launcher", url: "intent://com.sec.android.app.launcher/#Intent;scheme=android-app;end", bg: "#1d4ed8", text: "S" },
-      { name: "Open Package Disabler", url: "intent://com.ospolice.packagedisablerpro/#Intent;scheme=android-app;end", bg: "#0f766e", icon: ICONS.android },
-      { name: "Open Xiaomi ShareMe", url: "intent://com.xiaomi.midrop/#Intent;scheme=android-app;end", bg: "#06b6d4", icon: ICONS.clone },
-      { name: "Open Mi File Manager", url: "intent://com.mi.android.globalFileexplorer/#Intent;scheme=android-app;end", bg: "#eab308", icon: ICONS.folder },
-      { name: "Open Vivo EasyShare App", url: "intent://com.vivo.easyshare/#Intent;scheme=android-app;end", bg: "#0ea5e9", icon: ICONS.clone },
-      { name: "Open OPPO Phone Clone", url: "intent://com.coloros.backuprestore/#Intent;scheme=android-app;end", bg: "#10b981", icon: ICONS.clone },
-      { name: "Open Clone Phone OnePlus", url: "intent://com.oneplus.backuprestore/#Intent;scheme=android-app;end", bg: "#ef4444", icon: ICONS.clone },
-      { name: "Open XShare Mini (Infinix & Tecno)", url: "intent://com.infinix.xshare/#Intent;scheme=android-app;end", bg: "#2563eb", icon: ICONS.clone },
-      { name: "Open Palm Store (Transsion)", url: "intent://com.transsion.palmstore/#Intent;scheme=android-app;end", bg: "#ec4899", icon: ICONS.store },
-      { name: "Open Motorola Moto", url: "intent://com.motorola.moto/#Intent;scheme=android-app;end", bg: "#1e3a8a", text: "M" },
-      { name: "Open Moto Secure", url: "intent://com.motorola.securityhub/#Intent;scheme=android-app;end", bg: "#0f172a", icon: ICONS.shield },
-      { name: "Open Moto Hello You", url: "intent://com.motorola.ccc.notification/#Intent;scheme=android-app;end", bg: "#1e293b", text: "M" },
-      { name: "Open Motorola Launcher", url: "intent://com.motorola.launcher3/#Intent;scheme=android-app;end", bg: "#dc2626", text: "M" },
-      { name: "Open ASUS Phone Clone", url: "intent://com.asus.datatransfer/#Intent;scheme=android-app;end", bg: "#0284c7", icon: ICONS.clone },
-      { name: "Open Activity Launcher (Latest)", url: "intent://de.szalkowski.activitylauncher/#Intent;scheme=android-app;end", bg: "#475569", icon: ICONS.settings }
+    const universalShortcuts = [
+      { name: "Open Settings (All Brands)", sub: "Universal Android Settings", url: "intent:#Intent;action=android.settings.SETTINGS;end", bg: "#2563eb", icon: ICONS.settings },
+      { name: "Open Set Screen Lock / PIN", sub: "Universal Lock Setup", url: "intent://com.google.android.gms/#Intent;scheme=promote_smartlock_scheme;end", bg: "#f59e0b", icon: ICONS.lock },
+      { name: "Open Google Search App", sub: "All Android Phones", url: "intent:#Intent;action=android.intent.action.WEB_SEARCH;end", bg: "#f8fafc", icon: ICONS.google },
+      { name: "Open Google Assistant", sub: "Voice / Search Bypass", url: "intent:#Intent;action=android.intent.action.VOICE_COMMAND;end", bg: "#f8fafc", icon: ICONS.assistant },
+      { name: "Open Chrome Browser", sub: "Universal Browser", url: "intent://www.google.com/#Intent;scheme=https;package=com.android.chrome;end", bg: "#f8fafc", icon: ICONS.chrome },
+      { name: "Open YouTube App", sub: "All Android Phones", url: "intent://www.youtube.com/#Intent;scheme=https;package=com.google.android.youtube;end", bg: "#dc2626", icon: ICONS.youtube },
+      { name: "Open Phone Dialer", sub: "Emergency / Call Pad", url: "tel:", bg: "#22c55e", icon: ICONS.phone },
+      { name: "Open *#0*# Test Mode", sub: "Samsung / Secret Codes", url: "tel:*%230*%23", bg: "#16a34a", icon: ICONS.phone },
+      { name: "Open Accessibility Menu", sub: "All Brands Shortcut", url: "intent:#Intent;action=android.settings.ACCESSIBILITY_SETTINGS;end", bg: "#0284c7", icon: ICONS.access },
+      { name: "Open App Info / Manage Apps", sub: "Disable Google Play Services", url: "intent:#Intent;action=android.settings.APPLICATION_SETTINGS;end", bg: "#64748b", icon: ICONS.settings },
+      { name: "Open Developer / USB Options", sub: "Enable USB Debugging", url: "intent:#Intent;action=android.settings.APPLICATION_DEVELOPMENT_SETTINGS;end", bg: "#4b5563", icon: ICONS.usb },
+      { name: "Open Accounts / Add Google", sub: "Sync & Account Settings", url: "intent:#Intent;action=android.settings.ADD_ACCOUNT_SETTINGS;end", bg: "#f8fafc", icon: ICONS.google },
+      { name: "Open Security & Biometrics", sub: "Fingerprint / Face / Lock", url: "intent:#Intent;action=android.settings.SECURITY_SETTINGS;end", bg: "#db2777", icon: ICONS.lock },
+      { name: "Open Files / Storage Manager", sub: "Universal File Browser", url: "intent:#Intent;action=android.intent.action.VIEW;type=resource/folder;end", bg: "#f97316", icon: ICONS.folder },
+      { name: "Open Gmail App", sub: "Email Account Login", url: "intent:#Intent;package=com.google.android.gm;end", bg: "#f8fafc", icon: ICONS.gmail },
+      { name: "Open Google Maps", sub: "Navigation Share Bypass", url: "intent://maps.google.com/#Intent;scheme=https;package=com.google.android.apps.maps;end", bg: "#f8fafc", icon: ICONS.maps }
+    ];
+
+    const brandShortcuts = [
+      { name: "Samsung Galaxy Store", sub: "Samsung Only", url: "samsungapps://MainPage", bg: "#e11d48", icon: ICONS.store },
+      { name: "Alliance Shield (Galaxy Store)", sub: "Samsung Knox", url: "samsungapps://ProductDetail/com.rrivenllc.shieldx", bg: "#b45309", icon: ICONS.shield },
+      { name: "Files Shortcut (Galaxy Store)", sub: "Samsung Store", url: "samsungapps://ProductDetail/org.aospstudio.files", bg: "#f59e0b", icon: ICONS.folder },
+      { name: "Android Hidden (Galaxy Store)", sub: "Samsung Store", url: "samsungapps://ProductDetail/com.ceyhan.sets", bg: "#475569", icon: ICONS.settings },
+      { name: "S9 Launcher OS13 (Galaxy Store)", sub: "Samsung Store", url: "samsungapps://ProductDetail/com.s9launcher.galaxy.launcher", bg: "#111827", text: "S9" },
+      { name: "Samsung My Files", sub: "Samsung File Manager", url: "intent:#Intent;package=com.sec.android.app.myfiles;end", bg: "#f97316", icon: ICONS.folder },
+      { name: "Samsung Smart Switch", sub: "Samsung Transfer", url: "intent:#Intent;package=com.sec.android.easyMover;end", bg: "#3b82f6", text: "S" },
+      { name: "Samsung Secure Folder", sub: "Samsung Knox", url: "intent:#Intent;package=com.samsung.knox.securefolder;end", bg: "#0284c7", icon: ICONS.lock },
+      { name: "Samsung Internet Browser", sub: "Samsung Browser", url: "intent:#Intent;package=com.sec.android.app.sbrowser;end", bg: "#6366f1", text: "e" },
+      { name: "Samsung Calculator", sub: "Samsung App", url: "intent:#Intent;package=com.sec.android.app.popupcalculator;end", bg: "#0ea5e9", icon: ICONS.calc },
+      { name: "Xiaomi ShareMe", sub: "Redmi / POCO / Mi", url: "intent:#Intent;package=com.xiaomi.midrop;end", bg: "#06b6d4", icon: ICONS.clone },
+      { name: "Mi File Manager", sub: "Redmi / POCO / Mi", url: "intent:#Intent;package=com.mi.android.globalFileexplorer;end", bg: "#eab308", icon: ICONS.folder },
+      { name: "Vivo EasyShare", sub: "Vivo & iQOO", url: "intent:#Intent;package=com.vivo.easyshare;end", bg: "#0ea5e9", icon: ICONS.clone },
+      { name: "OPPO / Realme Phone Clone", sub: "OPPO & Realme", url: "intent:#Intent;package=com.coloros.backuprestore;end", bg: "#10b981", icon: ICONS.clone },
+      { name: "OnePlus Clone Phone", sub: "OnePlus Devices", url: "intent:#Intent;package=com.oneplus.backuprestore;end", bg: "#ef4444", icon: ICONS.clone },
+      { name: "Infinix & Tecno XShare Mini", sub: "Infinix / Tecno / Itel", url: "intent:#Intent;package=com.infinix.xshare;end", bg: "#2563eb", icon: ICONS.clone },
+      { name: "Palm Store (Infinix / Tecno)", sub: "Transsion Store", url: "intent:#Intent;package=com.transsion.palmstore;end", bg: "#ec4899", icon: ICONS.store },
+      { name: "Motorola Moto App", sub: "Motorola Devices", url: "intent:#Intent;package=com.motorola.moto;end", bg: "#1e3a8a", text: "M" },
+      { name: "Moto Secure", sub: "Motorola Security", url: "intent:#Intent;package=com.motorola.securityhub;end", bg: "#0f172a", icon: ICONS.shield },
+      { name: "Motorola Launcher", sub: "Motorola Home", url: "intent:#Intent;package=com.motorola.launcher3;end", bg: "#dc2626", text: "M" },
+      { name: "ASUS Phone Clone", sub: "ASUS Devices", url: "intent:#Intent;package=com.asus.datatransfer;end", bg: "#0284c7", icon: ICONS.clone },
+      { name: "Activity Launcher", sub: "If Installed on Phone", url: "intent:#Intent;package=de.szalkowski.activitylauncher;end", bg: "#475569", icon: ICONS.settings }
     ];
 
     const frpApkGroups = [
@@ -542,6 +550,23 @@
       }
     ];
 
+    function renderShortcutCards(list, q) {
+      return list
+        .filter(s => !q || s.name.toLowerCase().includes(q) || (s.sub || '').toLowerCase().includes(q))
+        .map(s => `
+          <a class="shortcut-card" href="${s.url}">
+            <div class="shortcut-icon" style="background:${s.bg};">
+              ${s.icon ? s.icon : `<span>${s.text || 'APP'}</span>`}
+            </div>
+            <div class="shortcut-label">
+              ${s.name}
+              ${s.sub ? `<span class="shortcut-sub">${s.sub}</span>` : ''}
+            </div>
+            <span class="shortcut-tag">OPEN</span>
+          </a>
+        `).join('');
+    }
+
     function renderFrpShortcuts() {
       const box = document.getElementById('frpShortcutsSection');
       if (currentCategory !== 'FRP APK') {
@@ -551,17 +576,8 @@
       box.style.display = 'block';
 
       const q = document.getElementById('searchInput').value.toLowerCase().trim();
-
-      const filteredShortcuts = directShortcuts.filter(s => !q || s.name.toLowerCase().includes(q));
-      const shortcutsHtml = filteredShortcuts.map(s => `
-        <a class="shortcut-card" href="${s.url}">
-          <div class="shortcut-icon" style="background:${s.bg};">
-            ${s.icon ? s.icon : `<span>${s.text || 'APP'}</span>`}
-          </div>
-          <div class="shortcut-label">${s.name}</div>
-          <span class="shortcut-tag">OPEN</span>
-        </a>
-      `).join('');
+      const univHtml = renderShortcutCards(universalShortcuts, q);
+      const brandHtml = renderShortcutCards(brandShortcuts, q);
 
       const groupsHtml = frpApkGroups.map(group => {
         const items = group.items.filter(a => !q || a.name.toLowerCase().includes(q));
@@ -583,8 +599,10 @@
       }).join('');
 
       box.innerHTML = `
-        <div class="frp-section-title">&#9889; FRP Bypass Direct App Shortcuts (Tap to Open)</div>
-        <div class="shortcut-grid">${shortcutsHtml || '<p style="color:#666;">No matching shortcut.</p>'}</div>
+        <div class="frp-section-title">&#9889; Universal All-Brand Shortcuts (Works on All Phones)</div>
+        <div class="shortcut-grid">${univHtml || '<p style="color:#666;">No matching shortcut.</p>'}</div>
+        <div class="frp-section-title">&#128241; Brand Specific Apps (Samsung, Vivo, Oppo, Xiaomi, Moto, Infinix)</div>
+        <div class="shortcut-grid">${brandHtml || '<p style="color:#666;">No matching brand app.</p>'}</div>
         <hr class="divider-line" />
         <div class="frp-section-title">&#128230; Direct FRP Bypass APKs (Download)</div>
         ${groupsHtml}
@@ -628,19 +646,37 @@
       window.scrollTo(0, 0);
     }
 
-    function openArticle(index) {
-      const item = allTools[index];
-      if (!item) return;
+    function getSafeItem(item) {
+      return {
+        name: item.name || item.title || item.tool_name || 'Mobile Servicing Tool',
+        category: (item.category || 'FREE TOOL').toUpperCase(),
+        date: item.date || 'December 15, 2026',
+        summary: item.summary || item.description || 'Click to view tool details, RAR password, and direct download link.',
+        image: (item.image && item.image !== 'logo.png') ? item.image : DEFAULT_CARD_SVG,
+        link: item.link || item.url || '#',
+        rar_password: item.rar_password || 'srmobiletech',
+        tool_username: item.tool_username || '',
+        tool_password: item.tool_password || '',
+        properties: Array.isArray(item.properties) ? item.properties : [],
+        how_to_use: Array.isArray(item.how_to_use) ? item.how_to_use : [],
+        changelog: Array.isArray(item.changelog) ? item.changelog : []
+      };
+    }
 
-      const propsHtml = (item.properties || []).map(p => `<li>${p}</li>`).join('');
-      const stepsHtml = (item.how_to_use || []).map(s => `<li>${s}</li>`).join('');
-      const updatesHtml = (item.changelog || []).map(u => `<li>${u}</li>`).join('');
+    function openArticle(index) {
+      const raw = allTools[index];
+      if (!raw) return;
+      const item = getSafeItem(raw);
+
+      const propsHtml = item.properties.map(p => `<li>${p}</li>`).join('');
+      const stepsHtml = item.how_to_use.map(s => `<li>${s}</li>`).join('');
+      const updatesHtml = item.changelog.map(u => `<li>${u}</li>`).join('');
 
       document.getElementById('articleContent').innerHTML = `
         <h1 class="article-title">${item.name}</h1>
-        <div class="article-author">&#9997; SRMOBILETECH &bull; ${item.date || 'December 15, 2026'}</div>
-        <p class="excerpt">${item.summary || ''}</p>
-        ${item.image ? `<img class="article-img" src="${item.image}" alt="${item.name}" />` : ''}
+        <div class="article-author">&#9997; SRMOBILETECH &bull; ${item.date}</div>
+        <p class="excerpt">${item.summary}</p>
+        <img class="article-img" src="${item.image}" onerror="this.src='${DEFAULT_CARD_SVG}'" alt="${item.name}" />
 
         ${propsHtml ? `<div class="sec-heading">Tool Properties:</div><ul class="article-list">${propsHtml}</ul>` : ''}
         ${stepsHtml ? `<div class="sec-heading">How To Use The Tool:</div><ul class="article-list">${stepsHtml}</ul>` : ''}
@@ -648,7 +684,7 @@
 
         <div class="cred-box">
           <div><strong>Category:</strong> ${item.category}</div>
-          ${item.rar_password ? `<div><strong>Password RAR =</strong> ${item.rar_password}</div>` : ''}
+          <div><strong>Password RAR =</strong> ${item.rar_password}</div>
           ${item.tool_username ? `<div><strong>Username:</strong> ${item.tool_username}</div>` : ''}
           ${item.tool_password ? `<div><strong>Pass:</strong> ${item.tool_password}</div>` : ''}
         </div>
@@ -668,12 +704,12 @@
       const container = document.getElementById('postsContainer');
 
       const filtered = allTools
-        .map((item, idx) => ({ item, idx }))
+        .map((raw, idx) => ({ item: getSafeItem(raw), idx }))
         .filter(({ item }) => {
-          const matchCat = currentCategory === 'ALL' || (item.category || '').toUpperCase() === currentCategory;
+          const matchCat = currentCategory === 'ALL' || item.category === currentCategory;
           const matchText = !q ||
-            (item.name || '').toLowerCase().includes(q) ||
-            (item.summary || '').toLowerCase().includes(q);
+            item.name.toLowerCase().includes(q) ||
+            item.summary.toLowerCase().includes(q);
           return matchCat && matchText;
         });
 
@@ -687,29 +723,28 @@
       }
 
       container.innerHTML = filtered.map(({ item, idx }, i) => {
-        const imgSrc = item.image || 'logo.png';
         if (i === 0) {
           return `
             <div class="featured-card" onclick="openArticle(${idx})">
               <div class="featured-img-wrap">
-                <img src="${imgSrc}" alt="${item.name}" />
-                <span class="cat-badge">${item.category || 'FREE TOOL'}</span>
+                <img src="${item.image}" onerror="this.src='${DEFAULT_CARD_SVG}'" alt="${item.name}" />
+                <span class="cat-badge">${item.category}</span>
               </div>
               <div class="green-title-box">${item.name}</div>
               <div class="meta-row">
-                <span>${item.date || 'December 15, 2026'}</span>
+                <span>${item.date}</span>
                 <span class="comment-badge">0</span>
               </div>
-              <p class="excerpt">${item.summary || ''}</p>
+              <p class="excerpt">${item.summary}</p>
             </div>
           `;
         }
         return `
           <div class="compact-card" onclick="openArticle(${idx})">
-            <img src="${imgSrc}" alt="${item.name}" />
+            <img src="${item.image}" onerror="this.src='${DEFAULT_CARD_SVG}'" alt="${item.name}" />
             <div class="compact-info">
               <div class="compact-title-box">${item.name}</div>
-              <div class="compact-date">${item.date || 'December 15, 2026'}</div>
+              <div class="compact-date">${item.date}</div>
             </div>
           </div>
         `;
@@ -719,7 +754,7 @@
     fetch('data.json')
       .then(res => res.json())
       .then(data => {
-        allTools = data;
+        allTools = Array.isArray(data) ? data : [];
         renderPosts();
       })
       .catch(() => {
